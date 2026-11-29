@@ -23,22 +23,25 @@ const AI_SUB_FILTERS: { id: AiSubFilterId; label: string; description: string }[
   {
     id: 'all',
     label: 'All AI Builds',
-    description: 'Commercial AI SaaS platforms, multi-agent pipelines, and active R&D prototypes.',
+    description:
+      'Auditable Trust Workstations, commercial AI SaaS platforms, and compliance-first builds.',
   },
   {
     id: 'agile-advisory',
     label: 'SaaS, Agile & Advisory',
-    description: 'BetterPresenting.ai engineering, SprintClarify backlogs, and conference intelligence.',
+    description:
+      'BetterPresenting.ai engineering, Gatekeeper stage-gate assurance, SprintClarify, and survey analytics.',
   },
   {
     id: 'regtech-security',
-    label: 'RegTech & Security',
-    description: 'Autonomous Cloud Run security auditing and cross-jurisdiction compliance checks.',
+    label: 'Trust, RegTech & Security',
+    description:
+      'Non-custodial MCP risk gates, stage-gate compliance, autonomous Cloud Run audits, and dual-market rules.',
   },
   {
     id: 'multimodal-web',
-    label: 'Multimodal & GenMedia',
-    description: 'Live voice interviewers, video fact verification, and multi-agent storyboarding.',
+    label: 'Multimodal Systems',
+    description: 'Low-latency Gemini voice interviewers and serverless video claim verification pipelines.',
   },
 ];
 
@@ -642,7 +645,7 @@ export function App() {
               {(
                 [
                   { id: 'home', label: 'Overview' },
-                  { id: 'ai-lab', label: 'AI Lab (8 Applied AI Builds)' },
+                  { id: 'ai-lab', label: `AI Lab (${aiItems.length} Applied AI Builds)` },
                   { id: 'enterprise', label: 'Enterprise (6 Mandates & Governance)' },
                 ] as const
               ).map((navItem) => {
@@ -885,11 +888,11 @@ export function App() {
                         Applied AI Showcase
                       </div>
                       <div className="text-base sm:text-lg font-extrabold text-white">
-                        Explore All 8 AI Builds & Live Workflow Demos
+                        Explore All {aiItems.length} AI Builds & Live Workflow Demos
                       </div>
                       <div className="text-xs text-slate-400 mt-1">
-                        Interactive SVG workflow pipelines for BetterPresenting.ai, SprintClarify,
-                        GuardianAI, EchoHire & more.
+                        Auditable Trust Workstations and SVG pipelines for BetterPresenting.ai,
+                        Tangem MCP Prototype, Gatekeeper Enterprise, SprintClarify & GuardianAI.
                       </div>
                     </div>
                     <ArrowRight className="w-5 h-5 text-sky-400 shrink-0 group-hover:translate-x-1 transition-transform duration-250 ease-out" />
@@ -1040,15 +1043,18 @@ export function App() {
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
                   <div>
                     <div className="text-xs font-bold uppercase tracking-widest text-sky-700 mb-1.5">
-                      Part A: Applied AI Engineering & Production SaaS
+                      Part A: Auditable Trust Workstations & Production AI SaaS
                     </div>
                     <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-950 mb-3">
                       AI Lab & Live Workflow Architecture
                     </h1>
                     <p className="text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
-                      Interactive pipeline flows reading directly from production schemas across{' '}
-                      <strong>BetterPresenting.ai (AskMerv)</strong>, autonomous Cloud Run security
-                      audits, multimodal voice/video agents, and independent R&D builds.
+                      Tactical Scale builds auditable{' '}
+                      <strong className="text-slate-900">Trust Workstations</strong> designed around
+                      compliance, pre-flight security guardrails, schema-enforced structured outputs,
+                      and privacy-first workflows rather than generic chatbots, spanning{' '}
+                      <strong>BetterPresenting.ai (AskMerv)</strong>, non-custodial MCP tooling, and
+                      enterprise stage-gate assurance.
                     </p>
                   </div>
 
@@ -1834,7 +1840,7 @@ export function App() {
                       </div>
                       <div className="pt-4 border-t border-slate-800">
                         <div className="text-2xl font-extrabold text-sky-400">
-                          8 AI & RegTech Builds
+                          {aiItems.length} AI & RegTech Builds
                         </div>
                         <div className="text-xs text-slate-400 mt-0.5">
                           Gemini, ADK 2.0, Gemma 4, Cloud Run & Cloudflare
@@ -2482,9 +2488,9 @@ export function App() {
                     <span>Watch Demo</span>
                   </button>
                 )}
-                {activeBlueprintItem.githubUrl && (
+                {activeBlueprintItem.repoUrl && (
                   <a
-                    href={activeBlueprintItem.githubUrl}
+                    href={activeBlueprintItem.repoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-950 border border-slate-300 text-xs font-bold transition-colors duration-250 ease-out inline-flex items-center space-x-1.5"
@@ -2878,9 +2884,9 @@ function PortfolioCard({
                 <span>View Blueprint</span>
                 <ArrowUpRight className="w-3 h-3 text-sky-700" />
               </button>
-              {item.githubUrl && (
+              {item.repoUrl && (
                 <a
-                  href={item.githubUrl}
+                  href={item.repoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-lg bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 text-[11px] font-bold transition-colors duration-250 ease-out"

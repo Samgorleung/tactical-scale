@@ -5,7 +5,8 @@ export type PortfolioCategoryTag =
   | 'Agentic AI & Cybersecurity Compliance'
   | 'Real-Time Multimodal AI'
   | 'RegTech & Financial Compliance'
-  | 'Generative Media & Workflow Automation'
+  | 'MCP Security & Non-Custodial AI'
+  | 'Enterprise Stage-Gate Assurance'
   | 'Technical Advisory & Production Support'
   | 'Applied AI & Conference Operations'
   | 'Financial Market Infrastructure & Clearing Operations'
@@ -73,7 +74,7 @@ export interface PortfolioItem {
   videoUrl?: string;
   liveUrl?: string;
   liveLabel?: string;
-  githubUrl?: string;
+  repoUrl?: string;
 }
 
 export const FILTER_TABS: {
@@ -85,14 +86,14 @@ export const FILTER_TABS: {
   {
     id: 'all',
     label: 'All Portfolio & Mandates',
-    shortLabel: 'All (14)',
+    shortLabel: 'All (15)',
     description: 'Complete track record across applied AI systems and tier-one enterprise transformation.',
   },
   {
     id: 'ai-systems',
     label: 'Applied AI Systems & Technical Builds',
-    shortLabel: 'Part A: Applied AI (8)',
-    description: 'Production-grade agentic workflows, multimodal applications, and AI coaching engagements.',
+    shortLabel: 'Part A: Applied AI (9)',
+    description: 'Production-grade agentic workflows, Trust Workstations, and AI coaching engagements.',
   },
   {
     id: 'enterprise-delivery',
@@ -178,6 +179,107 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     liveLabel: 'Live: BetterPresenting.ai',
   },
   {
+    id: 'tangem-mcp-prototype',
+    title: 'Tangem MCP Prototype',
+    subtitle: 'Non-Custodial MCP Trust Workstation with GoPlus Pre-Flight Risk Gate',
+    track: 'ai-systems',
+    trackLabel: 'Part A: Trust Workstation',
+    role: 'Creator & Lead Architect',
+    category: 'MCP Security & Non-Custodial AI',
+    filterGroups: ['all', 'ai-systems', 'regtech-security'],
+    techOrSectorLabel: 'Tech Stack',
+    techStack: [
+      'Tangem MCP Beta Schemas',
+      'GoPlus Security API',
+      'TypeScript & React',
+      'Non-Custodial Intent Flow',
+      '6-Step Dry-Run Autopilot',
+    ],
+    overview:
+      'Auditable non-custodial MCP workstation built on live Tangem MCP beta schemas with a Portfolio Health Dashboard, a GoPlus Security pre-flight risk gate (RED/AMBER/GREEN), a 6-step dry-run Autopilot Demo, and a strict hardware-signing intent flow that keeps private keys off the model.',
+    blueprintVariant: 'ai-pipeline',
+    architectureFlow: [
+      {
+        step: '01',
+        title: 'Tangem MCP Schema Intake',
+        detail:
+          'Reads live Tangem MCP beta schemas and multi-chain wallet state into the Portfolio Health Dashboard.',
+      },
+      {
+        step: '02',
+        title: 'GoPlus Pre-Flight Risk Gate',
+        detail:
+          'Screens target tokens, contracts, and addresses against GoPlus Security API into deterministic RED/AMBER/GREEN verdicts.',
+      },
+      {
+        step: '03',
+        title: '6-Step Dry-Run Autopilot',
+        detail:
+          'Simulates transaction intent step-by-step in an auditable dry-run Autopilot Demo before signing.',
+      },
+      {
+        step: '04',
+        title: 'Non-Custodial Hardware Intent',
+        detail:
+          'Emits a verified signing intent payload for physical Tangem hardware confirmation without exposing private keys.',
+      },
+    ],
+    highlightMetric:
+      'Deterministic RED/AMBER/GREEN Security Gate & Non-Custodial Hardware Signing Intent',
+    liveUrl: 'https://tangem-mcp-prototype.vercel.app',
+    liveLabel: 'Live Demo (Autopilot)',
+    repoUrl: 'https://github.com/Samgorleung/tangem-mcp-prototype',
+  },
+  {
+    id: 'gatekeeper-enterprise',
+    title: 'Gatekeeper Enterprise',
+    subtitle: 'Stage-Gate Project Assurance & Compliance Intelligence Workstation',
+    track: 'ai-systems',
+    trackLabel: 'Part A: Trust Workstation',
+    role: 'Creator & Lead Architect',
+    category: 'Enterprise Stage-Gate Assurance',
+    filterGroups: ['all', 'ai-systems', 'regtech-security', 'agile-advisory'],
+    techOrSectorLabel: 'Tech Stack',
+    techStack: [
+      'TypeScript & React',
+      'UK IPA Scout Foundations',
+      'Firestore & Security Rules',
+      'GDPR / Security / AI Ethics',
+      'Structured PDF Assurance',
+    ],
+    overview:
+      'Enterprise stage-gate project assurance and compliance intelligence workstation covering GDPR, Security, AI Ethics, and PMO governance. Adapted from open-source UK IPA Scout foundations into TypeScript with persistent Firestore project sessions, strict security rules, and structured PDF assurance reporting.',
+    blueprintVariant: 'ai-pipeline',
+    architectureFlow: [
+      {
+        step: '01',
+        title: 'Project Evidence Intake',
+        detail:
+          'Captures stage-gate documentation, business cases, and delivery artefacts inside persistent Firestore project sessions.',
+      },
+      {
+        step: '02',
+        title: '4-Domain Assurance Engine',
+        detail:
+          'Evaluates governance readiness across GDPR, Security, AI Ethics, and PMO delivery controls adapted from UK IPA Scout foundations.',
+      },
+      {
+        step: '03',
+        title: 'Rule-Guarded Workspace',
+        detail:
+          'Enforces strict Firestore security rules, role-scoped TypeScript state, and traceable review history per gate.',
+      },
+      {
+        step: '04',
+        title: 'Structured PDF Reporting',
+        detail:
+          'Exports board-ready PDF stage-gate assurance reports with prioritized risk flags and sign-off criteria.',
+      },
+    ],
+    highlightMetric: '4-Domain Stage-Gate Assurance (GDPR, Security, AI Ethics & PMO) with PDF Reporting',
+    repoUrl: 'https://github.com/Samgorleung/gatekeeper-enterprise',
+  },
+  {
     id: 'sprint-clarify',
     title: 'SprintClarify',
     subtitle: 'Agile Backlog & Dependency Decomposition Engine',
@@ -216,6 +318,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     highlightMetric: 'Schema-Enforced Sprint Decomposition & Dependency Graphs',
     videoUrl: 'https://youtu.be/X1Wsjzx7cpM?si=zVhZzLRBU1TfisIk',
+    repoUrl: 'https://github.com/Samgorleung/sprint-clarify',
   },
   {
     id: 'guardian-ai',
@@ -256,6 +359,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     organizationOrEvent: '#AllThingsAgentic Hackathon',
     highlightMetric: 'Autonomous Multi-Model Security & Compliance Auditing on Cloud Run',
     videoUrl: 'https://youtu.be/4gXi8fSt7gA?si=TKB00xLZTG1Tg8uN',
+    repoUrl: 'https://github.com/Samgorleung/guardian-ai-gdpr-agent',
   },
   {
     id: 'echohire',
@@ -376,44 +480,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     highlightMetric: 'Parallel Claim Extraction & Multimodal Video Verification',
     videoUrl: 'https://youtu.be/eYbYHq_tyJk?si=n46zCM44sLjokhmt',
-  },
-  {
-    id: 'extraordinary-agents',
-    title: 'Extraordinary Agents',
-    subtitle: 'Multi-AI Storyboarding & Video Production Pipeline',
-    track: 'ai-systems',
-    trackLabel: 'Part A: Applied AI Build',
-    role: 'Lead Architect',
-    category: 'Generative Media & Workflow Automation',
-    filterGroups: ['all', 'ai-systems', 'multimodal-web'],
-    techOrSectorLabel: 'Tech Stack',
-    techStack: ['Google GenMedia APIs', 'Multi-Agent Workflow', 'GitHub', 'WSL'],
-    overview:
-      'Multi-agent orchestration pipeline automating scriptwriting, character-consistent storyboarding, and video generation. Separates planning, prompt enforcement, and QA across specialized agent roles.',
-    blueprintVariant: 'ai-pipeline',
-    architectureFlow: [
-      {
-        step: '01',
-        title: 'Creative Brief Input',
-        detail: 'Defines narrative theme, character identity locks, and scene plan.',
-      },
-      {
-        step: '02',
-        title: 'Role-Separated Agents',
-        detail: 'Orchestrates writer, visual prompt enforcer, and continuity QA.',
-      },
-      {
-        step: '03',
-        title: 'GenMedia & WSL Runtime',
-        detail: 'Coordinates Google GenMedia APIs via reproducible CLI scripts.',
-      },
-      {
-        step: '04',
-        title: 'Continuity Video Output',
-        detail: 'Delivers character-consistent storyboards and rendered sequences.',
-      },
-    ],
-    highlightMetric: 'Role-Separated Multi-Agent Narrative & Visual QA Orchestration',
+    repoUrl: 'https://github.com/Samgorleung/cinefact-ai',
   },
   {
     id: 'post-event-survey-analyzer',
