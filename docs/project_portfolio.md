@@ -10,7 +10,18 @@
 * **Highlight Metric:** Production B2B AI SaaS Delivery with FinOps Guardrails & UK SME AI Coaching
 * **Live Product:** [BetterPresenting.ai](https://www.betterpresenting.ai/home?ref=tactical-scale)
 
-### 2. Tangem MCP Prototype
+### 2. ClearingPulse
+* **Role:** Co-Creator & Lead Architect (with Technical Engineering Partner)
+* **Tech Stack:** Firebase AI Logic Hybrid SDK, Chrome Built-in AI (Gemini Nano 4), Cloud Gemini 4 Hydrogen, Gemini 3.8 Flash Lite TTS, ISO 20022 sese.023 & MV3 Extension
+* **Category:** RegTech & Financial Compliance
+* **Overview & Business Value:** Hybrid AI post-trade settlement exception and CSDR Article 7 penalty triage workstation for SWIFT MT548 and ISO 20022 workflows. Uses the Firebase AI Logic Hybrid SDK with on-device Chrome Built-in AI (Gemini Nano 4) as a Zero-Trust Airlock for local triage, malformed payload repair, and PII masking with zero data egress, escalating only tokenized payloads to Cloud Gemini 4 Hydrogen for multi-leg netting notices and custody PDF parsing. Includes Gemini 3.8 Flash Lite TTS briefings, one-click ISO 20022 sese.023 XML cure exports, and a 380px Manifest V3 Chrome Extension side-panel.
+* **Highlight Metric:** Zero-Egress Local Airlock (Gemini Nano 4) to Cloud Gemini 4 Hydrogen with ISO 20022 sese.023 Cure Exports
+* **Live App:** [ClearingPulse](https://clearingpulse.ai.studio/)
+* **GitHub Repo:** [Samgorleung/clearingpulse-hybrid-ai](https://github.com/Samgorleung/clearingpulse-hybrid-ai)
+* **Devpost:** [ClearingPulse on Devpost](https://devpost.com/software/clearingpulse-hybrid-ai-post-trade-settlement-triage)
+* **Demo Video:** [ClearingPulse Demo](https://youtu.be/QJqWkYsHA9k?si=uyHfqIP1M1GUyJHb)
+
+### 3. Tangem MCP Prototype
 * **Role:** Creator & Lead Architect
 * **Tech Stack:** Tangem MCP Beta Schemas, GoPlus Security API, TypeScript & React, Non-Custodial Intent Flow, 6-Step Dry-Run Autopilot
 * **Category:** MCP Security & Non-Custodial AI
@@ -19,7 +30,7 @@
 * **Live Demo:** [Live Demo (Autopilot)](https://tangem-mcp-prototype.vercel.app)
 * **GitHub Repo:** [Samgorleung/tangem-mcp-prototype](https://github.com/Samgorleung/tangem-mcp-prototype)
 
-### 3. Gatekeeper Enterprise
+### 4. Gatekeeper Enterprise
 * **Role:** Creator & Lead Architect
 * **Tech Stack:** TypeScript & React, UK IPA Scout Foundations, Firestore & Security Rules, GDPR / Security / AI Ethics, Structured PDF Assurance
 * **Category:** Enterprise Stage-Gate Assurance
@@ -27,46 +38,45 @@
 * **Highlight Metric:** 4-Domain Stage-Gate Assurance (GDPR, Security, AI Ethics & PMO) with PDF Reporting
 * **GitHub Repo:** [Samgorleung/gatekeeper-enterprise](https://github.com/Samgorleung/gatekeeper-enterprise)
 
-### 4. SprintClarify: Agile Backlog & Dependency Decomposition Engine
+### 5. SprintClarify: Agile Backlog & Dependency Decomposition Engine
 * **Role:** Co-Creator & Lead Architect (with Technical Engineering Partner)
 * **Tech Stack:** Gemini 3.8 Flash, React 19, TypeScript, Tailwind CSS, Typed JSON Schemas
 * **Category:** AI Product & Agile Governance
 * **Overview & Business Value:** SprintClarify enforces structured engineering planning before code generation. The platform ingests high-level product requirements and decomposes them into granular, sprint-ready user stories complete with acceptance criteria, dependency graphs, and technical risk flags. By enforcing strict JSON schema outputs from Gemini models, it eliminates vague backlog items and accelerates sprint planning for agile delivery teams.
 * **GitHub Repo:** [Samgorleung/sprint-clarify](https://github.com/Samgorleung/sprint-clarify)
+* **Devpost:** [SprintClarify on Devpost](https://devpost.com/software/sprintclarify)
+* **Demo Video:** [SprintClarify Demo](https://www.youtube.com/watch?v=X1Wsjzx7cpM)
 
-### 5. GuardianAI: Autonomous Compliance & Security Auditing Agent
+### 6. GuardianAI: Autonomous Compliance & Security Auditing Agent
 * **Role:** Co-Creator & Security Architect
 * **Tech Stack:** Gemma 4, Gemini 3.7 Flash, Google Cloud Run, Containerized Microservices
 * **Category:** Agentic AI & Cybersecurity Compliance
 * **Overview & Business Value:** Built for the #AllThingsAgentic Hackathon, GuardianAI is an autonomous auditing agent deployed on Google Cloud Run. It evaluates technical documentation, system configurations, and operational workflows against regulatory and cybersecurity frameworks. Combining open-weights Gemma 4 models with Gemini 3.7 Flash, the system surfaces compliance gaps and generates actionable remediation logs automatically.
 * **GitHub Repo:** [Samgorleung/guardian-ai-gdpr-agent](https://github.com/Samgorleung/guardian-ai-gdpr-agent)
+* **Devpost:** [GuardianAI on Devpost](https://devpost.com/software/guardianai-0uhawp)
+* **Demo Video:** [GuardianAI Demo](https://www.youtube.com/watch?v=4gXi8fSt7gA)
 
-### 6. EchoHire: Adaptive Dual-Mode AI Career Coach & Interviewer
+### 7. EchoHire: Adaptive Dual-Mode AI Career Coach & Interviewer
 * **Role:** Co-Creator & AI Systems Lead (with Technical Engineering Partner)
 * **Tech Stack:** Gemini 3.1 Pro, Gemini 2.5 Live, Firebase, React, Tailwind CSS
 * **Category:** Real-Time Multimodal AI
 * **Overview & Business Value:** Developed for the Google Gemini Live Agent Challenge, EchoHire provides low-latency voice and text interview simulations. It operates in two distinct modes: an interactive interviewer that adapts follow-up questions in real time based on candidate responses, and an analytical career coach that evaluates transcripts against structured competency rubrics to provide actionable feedback.
+* **Devpost:** [EchoHire on Devpost](https://devpost.com/software/festival-card-agent)
 
-### 7. Dual-Market Corporate Compliance Analytics
+### 8. Dual-Market Corporate Compliance Analytics
 * **Role:** Co-Creator & Compliance Lead
 * **Tech Stack:** Gemini API, React, TypeScript, Tailwind CSS
 * **Category:** RegTech & Financial Compliance
 * **Overview & Business Value:** A specialized analytical platform designed to cross-reference corporate governance disclosures and regulatory requirements across dual-market jurisdictions. The tool streamlines compliance verification by extracting key statutory obligations and highlighting discrepancies across complex regulatory filings.
 
-### 8. CineFact AI: Serverless Video Intelligence & Multimodal Claim Verification Pipeline
+### 9. CineFact AI: Serverless Video Intelligence & Multimodal Claim Verification Pipeline
 * **Role:** Co-Creator & Lead Architect (with Technical Engineering Partner)
 * **Tech Stack:** Gemini API, Serverless Video Intelligence, Firestore, React, TypeScript
 * **Category:** Real-Time Multimodal AI
 * **Overview & Business Value:** A high-throughput serverless multimodal verification engine that analyzes video streams in real time, extracting factual assertions and cross-referencing them against authoritative knowledge bases with low-latency parallel claim verification. Designed for broadcast media verification and automated digital compliance workflows.
 * **GitHub Repo:** [Samgorleung/cinefact-ai](https://github.com/Samgorleung/cinefact-ai)
-
-### 9. Post-Event Survey & Slide Analyzer (Beta)
-* **Role:** Creator & Lead Architect
-* **Status:** Active R&D Prototype (In Testing / Pre-Launch)
-* **Tech Stack:** Gemini Multi-Depth Reasoning, React 19, TypeScript, Tailwind CSS, Persistent Archiving, Pre-Launch Beta
-* **Category:** Applied AI & Conference Operations
-* **Overview & Business Value:** Independent full-stack R&D prototype currently in testing, inspired by earlier Gemini Gem and NotebookLM survey analysis experiments for UK professional conferences. Built as a standalone, platform-agnostic web workspace with configurable analysis depth, comparison modes, and persistent archiving.
-* **Highlight Metric:** Independent Pre-Launch Prototype Evolving Gem & NotebookLM Experiments into a Standalone Web App
+* **Devpost:** [CineFact AI on Devpost](https://devpost.com/software/cinefact-ai)
+* **Demo Video:** [CineFact AI Demo](https://youtu.be/eYbYHq_tyJk?si=n46zCM44sLjokhmt)
 
 ---
 

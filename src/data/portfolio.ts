@@ -8,7 +8,6 @@ export type PortfolioCategoryTag =
   | 'MCP Security & Non-Custodial AI'
   | 'Enterprise Stage-Gate Assurance'
   | 'Technical Advisory & Production Support'
-  | 'Applied AI & Conference Operations'
   | 'Financial Market Infrastructure & Clearing Operations'
   | 'Insurance & Healthcare Financial Services'
   | 'Actuarial Systems & Cloud Infrastructure'
@@ -75,6 +74,7 @@ export interface PortfolioItem {
   liveUrl?: string;
   liveLabel?: string;
   repoUrl?: string;
+  devpostUrl?: string;
 }
 
 export const FILTER_TABS: {
@@ -177,6 +177,61 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     highlightMetric: 'Production B2B AI SaaS Delivery with FinOps Guardrails & UK SME AI Coaching',
     liveUrl: 'https://www.betterpresenting.ai/home?ref=tactical-scale',
     liveLabel: 'Live: BetterPresenting.ai',
+  },
+  {
+    id: 'clearingpulse',
+    title: 'ClearingPulse',
+    subtitle: 'Hybrid AI Post-Trade Settlement Exception & CSDR Article 7 Triage Workstation',
+    track: 'ai-systems',
+    trackLabel: 'Part A: Trust Workstation',
+    role: 'Co-Creator & Lead Architect',
+    collaborator: 'Technical Engineering Partner',
+    category: 'RegTech & Financial Compliance',
+    filterGroups: ['all', 'ai-systems', 'regtech-security'],
+    techOrSectorLabel: 'Tech Stack',
+    techStack: [
+      'Firebase AI Logic Hybrid SDK',
+      'Chrome Built-in AI (Gemini Nano 4)',
+      'Cloud Gemini 4 Hydrogen',
+      'Gemini 3.8 Flash Lite TTS',
+      'ISO 20022 sese.023 & MV3 Extension',
+    ],
+    overview:
+      'Hybrid AI post-trade settlement exception and CSDR Article 7 penalty triage workstation for SWIFT MT548 and ISO 20022 workflows. Uses the Firebase AI Logic Hybrid SDK with on-device Chrome Built-in AI (Gemini Nano 4) as a Zero-Trust Airlock for local triage, malformed payload repair, and PII masking with zero data egress, escalating only tokenized payloads to Cloud Gemini 4 Hydrogen for multi-leg netting notices and custody PDF parsing. Includes Gemini 3.8 Flash Lite TTS briefings, one-click ISO 20022 sese.023 XML cure exports, and a 380px Manifest V3 Chrome Extension side-panel.',
+    blueprintVariant: 'ai-pipeline',
+    architectureFlow: [
+      {
+        step: '01',
+        title: 'Zero-Trust Local Airlock',
+        detail:
+          'On-device Chrome Built-in AI (Gemini Nano 4) runs local SWIFT MT548 and ISO 20022 triage, malformed payload repair, and PII masking with zero data egress.',
+      },
+      {
+        step: '02',
+        title: 'Tokenized Cloud Escalation',
+        detail:
+          'Firebase AI Logic Hybrid SDK escalates only tokenized payloads to Cloud Gemini 4 Hydrogen for multi-leg netting notices and custody PDF parsing.',
+      },
+      {
+        step: '03',
+        title: 'CSDR Triage & TTS Briefings',
+        detail:
+          'Assesses CSDR Article 7 penalty exposure and produces executive audio briefings through Gemini 3.8 Flash Lite TTS.',
+      },
+      {
+        step: '04',
+        title: 'XML Cure & MV3 Side-Panel',
+        detail:
+          'Exports one-click ISO 20022 sese.023 XML cure messages inside a 380px Manifest V3 Chrome Extension side-panel.',
+      },
+    ],
+    highlightMetric:
+      'Zero-Egress Local Airlock (Gemini Nano 4) to Cloud Gemini 4 Hydrogen with ISO 20022 sese.023 Cure Exports',
+    repoUrl: 'https://github.com/Samgorleung/clearingpulse-hybrid-ai',
+    liveUrl: 'https://clearingpulse.ai.studio/',
+    liveLabel: 'Live App',
+    devpostUrl: 'https://devpost.com/software/clearingpulse-hybrid-ai-post-trade-settlement-triage',
+    videoUrl: 'https://youtu.be/QJqWkYsHA9k?si=uyHfqIP1M1GUyJHb',
   },
   {
     id: 'tangem-mcp-prototype',
@@ -317,8 +372,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       },
     ],
     highlightMetric: 'Schema-Enforced Sprint Decomposition & Dependency Graphs',
-    videoUrl: 'https://youtu.be/X1Wsjzx7cpM?si=zVhZzLRBU1TfisIk',
+    videoUrl: 'https://www.youtube.com/watch?v=X1Wsjzx7cpM',
     repoUrl: 'https://github.com/Samgorleung/sprint-clarify',
+    devpostUrl: 'https://devpost.com/software/sprintclarify',
   },
   {
     id: 'guardian-ai',
@@ -358,8 +414,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     organizationOrEvent: '#AllThingsAgentic Hackathon',
     highlightMetric: 'Autonomous Multi-Model Security & Compliance Auditing on Cloud Run',
-    videoUrl: 'https://youtu.be/4gXi8fSt7gA?si=TKB00xLZTG1Tg8uN',
+    videoUrl: 'https://www.youtube.com/watch?v=4gXi8fSt7gA',
     repoUrl: 'https://github.com/Samgorleung/guardian-ai-gdpr-agent',
+    devpostUrl: 'https://devpost.com/software/guardianai-0uhawp',
   },
   {
     id: 'echohire',
@@ -401,6 +458,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     organizationOrEvent: 'Google Gemini Live Agent Challenge',
     highlightMetric: 'Low-Latency Bidirectional Voice & Competency Rubric Evaluation',
     videoUrl: 'https://youtu.be/vVuzmVtWq84?si=8l651Z7YqxeEW5ut',
+    devpostUrl: 'https://devpost.com/software/festival-card-agent',
   },
   {
     id: 'dual-market-compliance',
@@ -481,51 +539,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     highlightMetric: 'Parallel Claim Extraction & Multimodal Video Verification',
     videoUrl: 'https://youtu.be/eYbYHq_tyJk?si=n46zCM44sLjokhmt',
     repoUrl: 'https://github.com/Samgorleung/cinefact-ai',
-  },
-  {
-    id: 'post-event-survey-analyzer',
-    title: 'Post-Event Survey & Slide Analyzer (Beta)',
-    subtitle: 'Independent Conference Analytics Prototype (In Testing / Pre-Launch)',
-    track: 'ai-systems',
-    trackLabel: 'Part A: Active R&D Prototype',
-    role: 'Creator & Lead Architect',
-    category: 'Applied AI & Conference Operations',
-    filterGroups: ['all', 'ai-systems', 'agile-advisory'],
-    techOrSectorLabel: 'Tech Stack',
-    techStack: [
-      'Gemini Multi-Depth Reasoning',
-      'React 19',
-      'TypeScript',
-      'Tailwind CSS',
-      'Persistent Archiving',
-      'Pre-Launch Beta',
-    ],
-    overview:
-      'Independent full-stack R&D prototype currently in testing, inspired by earlier Gemini Gem and NotebookLM survey analysis experiments for UK professional conferences. Built as a standalone, platform-agnostic web workspace with configurable analysis depth, comparison modes, and persistent archiving.',
-    blueprintVariant: 'ai-pipeline',
-    architectureFlow: [
-      {
-        step: '01',
-        title: 'Survey & Deck Ingestion',
-        detail: 'Ingests raw post-event feedback exports, attendee comments, and speaker slide decks.',
-      },
-      {
-        step: '02',
-        title: 'Configurable Reasoning Core',
-        detail: 'Applies selectable analysis depth and comparison modes to extract sentiment and actionable lessons.',
-      },
-      {
-        step: '03',
-        title: 'Persistent App Storage',
-        detail: 'Archives analyzed presentations and multi-session comparisons in an independent web workspace.',
-      },
-      {
-        step: '04',
-        title: 'Structured Insights (Beta)',
-        detail: 'Generates executive summaries and slide-by-slide feedback reports (currently in pre-launch testing).',
-      },
-    ],
-    highlightMetric: 'Independent Pre-Launch Prototype Evolving Gem & NotebookLM Experiments into a Standalone Web App',
+    devpostUrl: 'https://devpost.com/software/cinefact-ai',
   },
 
   // Part B: Enterprise Transformation & Regulatory Delivery
