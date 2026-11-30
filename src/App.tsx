@@ -2,8 +2,6 @@ import React, { useState, useMemo, useEffect } from 'react';
 import {
   ArrowUpRight,
   ArrowRight,
-  ChevronDown,
-  ChevronUp,
   ExternalLink,
   Menu,
   X,
@@ -408,7 +406,6 @@ export function App() {
     typeof window !== 'undefined' ? parseHashTargetSection(window.location.hash) : null
   );
   const [aiSubFilter, setAiSubFilter] = useState<AiSubFilterId>('all');
-  const [expandedWorkflowIds, setExpandedWorkflowIds] = useState<Record<string, boolean>>({});
   const [activeScenarioIdx, setActiveScenarioIdx] = useState<number>(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
   const [activeVideoItem, setActiveVideoItem] = useState<PortfolioItem | null>(null);
@@ -534,13 +531,6 @@ export function App() {
   }, [aiSubFilter]);
 
   const activeScenario = DIAGNOSTIC_SCENARIOS[activeScenarioIdx];
-
-  const toggleWorkflowPreview = (id: string) => {
-    setExpandedWorkflowIds((prev) => ({
-      ...prev,
-      [id]: !prev[id],
-    }));
-  };
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
@@ -1215,7 +1205,7 @@ export function App() {
                       Applied AI Systems & Independent R&D Prototypes
                     </h3>
                     <span className="text-xs text-slate-500">
-                      Click Preview Workflow on any card to step through its architecture inline.
+                      Click View Blueprint on any card to inspect its live workflow animation and architecture.
                     </span>
                   </div>
 
@@ -1226,9 +1216,6 @@ export function App() {
                         item={item}
                         onWatchDemo={(selected) => setActiveVideoItem(selected)}
                         onViewBlueprint={(selected) => setActiveBlueprintItem(selected)}
-                        allowWorkflowToggle
-                        isWorkflowExpanded={Boolean(expandedWorkflowIds[item.id])}
-                        onToggleWorkflow={() => toggleWorkflowPreview(item.id)}
                       />
                     ))}
                   </div>
@@ -2780,16 +2767,10 @@ function PortfolioCard({
   item,
   onWatchDemo,
   onViewBlueprint,
-  allowWorkflowToggle = false,
-  isWorkflowExpanded = false,
-  onToggleWorkflow,
 }: {
   item: PortfolioItem;
   onWatchDemo: (item: PortfolioItem) => void;
   onViewBlueprint: (item: PortfolioItem) => void;
-  allowWorkflowToggle?: boolean;
-  isWorkflowExpanded?: boolean;
-  onToggleWorkflow?: () => void;
 }) {
   return (
     <div className="bg-white p-6 sm:p-7 rounded-lg border border-slate-200 hover:border-sky-700 hover:-translate-y-0.5 transition-all duration-250 ease-out flex flex-col justify-between">
@@ -2833,13 +2814,6 @@ function PortfolioCard({
       </div>
 
       <div>
-        {/* Inline Expandable Workflow Animation (AI Lab Cards) */}
-        {allowWorkflowToggle && isWorkflowExpanded && (
-          <div className="mb-4">
-            <WorkflowAnimation steps={item.architectureFlow} compact />
-          </div>
-        )}
-
         {/* Highlight Metric / Outcome */}
         {item.highlightMetric && (
           <div className="text-xs font-semibold text-slate-900 py-2 px-3 rounded bg-slate-50 border-l-2 border-sky-700 mb-4">
@@ -2857,25 +2831,6 @@ function PortfolioCard({
               {item.techOrSectorLabel}
             </span>
             <div className="flex flex-wrap items-center gap-2">
-              {allowWorkflowToggle && onToggleWorkflow && (
-                <button
-                  type="button"
-                  onClick={onToggleWorkflow}
-                  aria-expanded={isWorkflowExpanded}
-                  className={`inline-flex items-center space-x-1 px-3 py-1 rounded-lg border text-[11px] font-bold transition-colors duration-250 ease-out ${
-                    isWorkflowExpanded
-                      ? 'bg-sky-700 text-white border-sky-700'
-                      : 'bg-white hover:bg-slate-50 text-sky-700 border-slate-300 hover:border-sky-700'
-                  }`}
-                >
-                  <span>{isWorkflowExpanded ? 'Hide Workflow' : 'Preview Workflow'}</span>
-                  {isWorkflowExpanded ? (
-                    <ChevronUp className="w-3 h-3" />
-                  ) : (
-                    <ChevronDown className="w-3 h-3" />
-                  )}
-                </button>
-              )}
               <button
                 type="button"
                 onClick={() => onViewBlueprint(item)}
