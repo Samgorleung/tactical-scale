@@ -50,6 +50,18 @@ export interface ClientTestimonial {
   authorRole: string;
 }
 
+export interface TriageMatrixRow {
+  incident: string;
+  severity: 'Critical' | 'High' | 'Medium' | 'Needs Review';
+  team: string;
+}
+
+export interface EvidenceFigure {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 export interface PortfolioItem {
   id: string;
   title: string;
@@ -68,6 +80,8 @@ export interface PortfolioItem {
   impactStats?: ImpactStat[];
   topologyLayers?: TopologyLayer[];
   testimonials?: ClientTestimonial[];
+  triageMatrix?: TriageMatrixRow[];
+  evidenceGallery?: EvidenceFigure[];
   highlightMetric?: string;
   organizationOrEvent?: string;
   videoUrl?: string;
@@ -333,6 +347,91 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     highlightMetric: '4-Domain Stage-Gate Assurance (GDPR, Security, AI Ethics & PMO) with PDF Reporting',
     repoUrl: 'https://github.com/Samgorleung/gatekeeper-enterprise',
+  },
+  {
+    id: 'concourse-triage',
+    title: 'Automated Matchday Concourse Safety & Dispatch Triage',
+    subtitle: 'Event-Driven Computer Vision & UK Fire Safety Order 2005 Triage Workflow',
+    track: 'ai-systems',
+    trackLabel: 'Part A: Trust Workstation',
+    role: 'Creator & Lead Architect',
+    category: 'Real-Time Multimodal AI',
+    filterGroups: ['all', 'ai-systems', 'multimodal-web', 'regtech-security'],
+    techOrSectorLabel: 'Tech Stack',
+    techStack: [
+      'Viso Now',
+      'Make.com',
+      'Slack',
+      'monday.com',
+      'Computer Vision',
+      'Operational Governance',
+    ],
+    overview:
+      'High-footfall stadium concourses require rapid detection of physical hazards, particularly obstructed fire exits under the UK Regulatory Reform (Fire Safety) Order 2005, without overwhelming operations teams with false alerts. Tactical Scale designed an event-driven computer vision triage workflow that evaluates periodic concourse snapshots and short clips across four operational categories, applying strict confidence guardrails so ambiguous footage routes to human review instead of triggering false alarms.',
+    blueprintVariant: 'ai-pipeline',
+    architectureFlow: [
+      {
+        step: '01',
+        title: 'Capture',
+        detail: 'Discrete concourse snapshots and short video clips.',
+      },
+      {
+        step: '02',
+        title: 'Viso Now Triage Engine',
+        detail:
+          'Classifies hazards against UK Fire Safety Order rules and emits a strict 5-field JSON payload (incident, severity, team, zone, summary) only for confirmed incidents.',
+      },
+      {
+        step: '03',
+        title: 'Make.com Orchestration',
+        detail:
+          'Receives the webhook and applies a Confirmed Incident Only filter to drop clear or unconfirmed uploads.',
+      },
+      {
+        step: '04',
+        title: 'Dispatch & Audit',
+        detail:
+          'Posts instant formatted alerts to Slack (#concourse-ops-alerts) and logs trackable tasks on monday.com (Matchday Concourse Ops).',
+      },
+    ],
+    triageMatrix: [
+      { incident: 'Blocked Exit', severity: 'Critical', team: 'Safety' },
+      { incident: 'Unattended Bag', severity: 'Critical', team: 'Security' },
+      { incident: 'Floor Spill', severity: 'High', team: 'Cleaning / Bar' },
+      { incident: 'Queue Surge', severity: 'Medium', team: 'Venue Ops' },
+      {
+        incident: 'Unclear Evidence',
+        severity: 'Needs Review',
+        team: 'Human Triage (no automated dispatch)',
+      },
+    ],
+    evidenceGallery: [
+      {
+        src: '/images/concourse-triage/visonow-activity.png',
+        alt: 'Viso Now Activity Board showing triaged concourse hazards and filtered clear footage',
+        caption:
+          'Viso Now Activity Board: 3 confirmed hazards triaged by severity alongside 1 clear clip filtered as No Incident.',
+      },
+      {
+        src: '/images/concourse-triage/make-scenario.png',
+        alt: 'Make.com orchestration scenario with Confirmed Incident Only webhook filter',
+        caption:
+          'Make.com orchestration with a Confirmed Incident Only filter preventing empty payloads.',
+      },
+      {
+        src: '/images/concourse-triage/slack-alerts.png',
+        alt: 'Slack dispatch alerts in #concourse-ops-alerts with timestamps and camera zones',
+        caption:
+          'Real-time floor dispatch alerts routed to #concourse-ops-alerts with timestamps and camera zones.',
+      },
+      {
+        src: '/images/concourse-triage/monday-board.png',
+        alt: 'monday.com Matchday Concourse Ops board logging severity, category, and dispatch team',
+        caption:
+          'Automated incident audit trail on monday.com mapped by severity, category, and dispatch team.',
+      },
+    ],
+    highlightMetric: '4-Category Vision Triage with Confirmed-Incident Filter & Human Review Guardrail',
   },
   {
     id: 'sprint-clarify',

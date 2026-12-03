@@ -2172,10 +2172,115 @@ export function App() {
 
               {activeBlueprintItem.blueprintVariant === 'ai-pipeline' && (
                 <>
+                  {(activeBlueprintItem.triageMatrix?.length ||
+                    activeBlueprintItem.evidenceGallery?.length) && (
+                    <div className="bg-white border border-slate-200 rounded-lg p-5">
+                      <div className="text-[10px] font-bold uppercase tracking-widest text-sky-700 mb-1.5">
+                        Operational Context & Guardrail Summary
+                      </div>
+                      <p className="text-sm text-slate-700 leading-relaxed">
+                        {activeBlueprintItem.overview}
+                      </p>
+                    </div>
+                  )}
+
                   <WorkflowAnimation
                     steps={activeBlueprintItem.architectureFlow}
                     title="Engineering Pipeline Telemetry & Model Execution Flow"
                   />
+
+                  {activeBlueprintItem.triageMatrix &&
+                    activeBlueprintItem.triageMatrix.length > 0 && (
+                      <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
+                        <div className="px-5 py-3.5 border-b border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
+                          <span className="text-[11px] font-bold uppercase tracking-widest text-sky-700">
+                            Triage & Routing Matrix
+                          </span>
+                          <span className="text-[11px] font-semibold text-slate-500">
+                            UK Regulatory Reform (Fire Safety) Order 2005
+                          </span>
+                        </div>
+                        <div className="overflow-x-auto">
+                          <table className="w-full text-left border-collapse">
+                            <thead>
+                              <tr className="border-b border-slate-200 text-[10px] font-bold uppercase tracking-wider text-slate-500 bg-white">
+                                <th className="py-3 px-5">Incident Category</th>
+                                <th className="py-3 px-5">Severity</th>
+                                <th className="py-3 px-5">Dispatch / Routing</th>
+                              </tr>
+                            </thead>
+                            <tbody className="divide-y divide-slate-200 text-xs sm:text-sm">
+                              {activeBlueprintItem.triageMatrix.map((row) => {
+                                const severityClass =
+                                  row.severity === 'Critical'
+                                    ? 'bg-slate-950 text-white'
+                                    : row.severity === 'High'
+                                      ? 'bg-sky-700 text-white'
+                                      : row.severity === 'Medium'
+                                        ? 'bg-slate-200 text-slate-900'
+                                        : 'bg-white text-slate-700 border border-slate-300';
+
+                                return (
+                                  <tr key={row.incident}>
+                                    <td className="py-3 px-5 font-bold text-slate-950">
+                                      {row.incident}
+                                    </td>
+                                    <td className="py-3 px-5">
+                                      <span
+                                        className={`inline-block px-2.5 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider ${severityClass}`}
+                                      >
+                                        {row.severity}
+                                      </span>
+                                    </td>
+                                    <td className="py-3 px-5 text-slate-700 font-medium">
+                                      {row.team}
+                                    </td>
+                                  </tr>
+                                );
+                              })}
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    )}
+
+                  {activeBlueprintItem.evidenceGallery &&
+                    activeBlueprintItem.evidenceGallery.length > 0 && (
+                      <div>
+                        <div className="text-[11px] font-bold uppercase tracking-widest text-sky-700 mb-3">
+                          Workflow Evidence & Operational Outputs
+                        </div>
+                        <div className="grid md:grid-cols-2 gap-4">
+                          {activeBlueprintItem.evidenceGallery.map((fig, idx) => (
+                            <figure
+                              key={fig.src}
+                              className="bg-white border border-slate-200 rounded-lg overflow-hidden flex flex-col"
+                            >
+                              <a
+                                href={fig.src}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="block bg-slate-50 border-b border-slate-200 hover:opacity-95 transition-opacity duration-250 ease-out"
+                                title="Open full-size screenshot"
+                              >
+                                <img
+                                  src={fig.src}
+                                  alt={fig.alt}
+                                  loading="lazy"
+                                  className="w-full h-auto block"
+                                />
+                              </a>
+                              <figcaption className="p-3.5 text-xs text-slate-600 leading-relaxed">
+                                <span className="font-bold text-slate-950 mr-1.5">
+                                  {String(idx + 1).padStart(2, '0')}.
+                                </span>
+                                {fig.caption}
+                              </figcaption>
+                            </figure>
+                          ))}
+                        </div>
+                      </div>
+                    )}
 
                   {activeBlueprintItem.testimonials &&
                     activeBlueprintItem.testimonials.length > 0 && (
