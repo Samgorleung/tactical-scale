@@ -399,12 +399,8 @@ function parseHashTargetSection(hash: string): string | null {
 }
 
 export function App() {
-  const [activeView, setActiveView] = useState<ViewId>(() =>
-    typeof window !== 'undefined' ? parseHashToView(window.location.hash) : 'home'
-  );
-  const [pendingScrollTarget, setPendingScrollTarget] = useState<string | null>(() =>
-    typeof window !== 'undefined' ? parseHashTargetSection(window.location.hash) : null
-  );
+  const [activeView, setActiveView] = useState<ViewId>('home');
+  const [pendingScrollTarget, setPendingScrollTarget] = useState<string | null>(null);
   const [aiSubFilter, setAiSubFilter] = useState<AiSubFilterId>('all');
   const [activeScenarioIdx, setActiveScenarioIdx] = useState<number>(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
@@ -458,6 +454,9 @@ export function App() {
       if (!nextSection) {
         window.scrollTo({ top: 0, behavior: 'auto' });
       }
+    }
+    if (window.location.hash) {
+      handleHashChange();
     }
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
@@ -2677,11 +2676,19 @@ export function App() {
             </div>
             <p className="text-slate-400">
               Trading Identity:{' '}
-              <strong className="text-slate-200">Sam Leung T/A Tactical Scale</strong> (Sole Trader
-              transitioning to UK Limited Company)
+              <strong className="text-slate-200">
+                Tat Shun Leung (Sam Leung) trading as Tactical Scale
+              </strong>{' '}
+              (Sole Trader transitioning to UK Limited Company)
             </p>
             <p className="text-slate-500">
-              Greater London, United Kingdom | Principal Consultant: Sam Leung, PMP, DASSM
+              Greater London, United Kingdom | Principal Consultant: Sam Leung, PMP, DASSM |{' '}
+              <a
+                href="mailto:sam@tactical-scale.com"
+                className="text-sky-400 hover:text-sky-300 font-semibold transition-colors duration-250 ease-out"
+              >
+                sam@tactical-scale.com
+              </a>
             </p>
           </div>
 
@@ -2737,9 +2744,24 @@ export function App() {
               >
                 Devpost
               </a>
+              <span className="text-slate-700">|</span>
+              <a
+                href="/privacy"
+                className="hover:text-sky-400 transition-colors duration-250 ease-out"
+              >
+                Privacy Policy
+              </a>
+              <span className="text-slate-700">|</span>
+              <a
+                href="/terms"
+                className="hover:text-sky-400 transition-colors duration-250 ease-out"
+              >
+                Terms of Use
+              </a>
             </div>
             <div className="text-slate-500">
-              © {new Date().getFullYear()} Sam Leung T/A Tactical Scale. All rights reserved.
+              © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Tat Shun Leung
+              (Sam Leung) trading as Tactical Scale. All rights reserved.
             </div>
           </div>
         </div>
