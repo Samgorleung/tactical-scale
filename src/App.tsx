@@ -2718,7 +2718,7 @@ export function App() {
             <p className="text-slate-400">
               Trading Identity:{' '}
               <strong className="text-slate-200">
-                Tat Shun Leung (Sam Leung) trading as Tactical Scale
+                Sam Leung trading as Tactical Scale
               </strong>{' '}
               (Sole Trader)
             </p>
@@ -2801,8 +2801,8 @@ export function App() {
               </a>
             </div>
             <div className="text-slate-500">
-              © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Tat Shun Leung
-              (Sam Leung) trading as Tactical Scale. All rights reserved.
+              © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Sam Leung trading
+              as Tactical Scale. All rights reserved.
             </div>
           </div>
         </div>
