@@ -157,7 +157,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       'UK SME AI Advisory',
     ],
     overview:
-      'Co-architected and stabilized production B2B AI SaaS tools powering BetterPresenting.ai (AskMerv), including Presentation Impact Analyst (PIA) and AI Speech Evaluator, with model fallback chains, FinOps token caps, and automated PPTX exports, alongside executive PMBOK and AI coaching for UK SMEs.',
+      'Co-architected and advised on live partner AI platform tools powering BetterPresenting.ai (AskMerv), including Presentation Impact Analyst (PIA) and AI Speech Evaluator, with model fallback chains, FinOps token caps, and automated PPTX exports, alongside executive PMBOK and AI coaching for UK SMEs.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -188,7 +188,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
         authorRole: 'PMI UK Mentoring Programme Mentee (UK Design Studio)',
       },
     ],
-    highlightMetric: 'Production B2B AI SaaS Delivery with FinOps Guardrails & UK SME AI Coaching',
+    highlightMetric:
+      'Live Partner AI Platform Advisory & Co-Architecture (BetterPresenting.ai) with FinOps Guardrails & UK SME Coaching',
     liveUrl: 'https://www.betterpresenting.ai/home?ref=tactical-scale',
     liveLabel: 'Live: BetterPresenting.ai',
   },

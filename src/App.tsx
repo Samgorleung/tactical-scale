@@ -742,9 +742,10 @@ export function App() {
                   <li className="flex items-start space-x-2.5">
                     <span className="text-sky-700 font-extrabold shrink-0">02.</span>
                     <span>
-                      <strong className="text-slate-950">Production AI SaaS:</strong> Co-architected
-                      B2B products powering BetterPresenting.ai (AskMerv) with fallback chains and
-                      FinOps caps.
+                      <strong className="text-slate-950">Live Partner AI SaaS Advisory:</strong>{' '}
+                      Co-architected and advised on live partner tools powering BetterPresenting.ai
+                      (AskMerv) with fallback chains and FinOps caps, alongside demonstration
+                      prototypes.
                     </span>
                   </li>
                   <li className="flex items-start space-x-2.5">
@@ -843,7 +844,7 @@ export function App() {
                       Selected Flagship Proof
                     </h2>
                     <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950">
-                      Live Commercial AI SaaS & Regulated Enterprise Delivery
+                      Partner AI SaaS Advisory & Prior Regulated Enterprise Delivery
                     </h3>
                   </div>
                   <span className="text-xs text-slate-500 font-medium">
@@ -861,6 +862,16 @@ export function App() {
                     />
                   ))}
                 </div>
+
+                <p className="mt-5 text-xs text-slate-500 leading-relaxed border-t border-slate-200 pt-4">
+                  <strong className="text-slate-700">Attribution &amp; Scope Note:</strong> Part B
+                  Enterprise Delivery case studies and reported outcomes (including uptime, cost
+                  savings, and automation percentages) represent historical programmes led by Sam
+                  Leung in prior corporate employment roles, not guaranteed SLAs or contracts
+                  delivered under Tactical Scale. Part A distinguishes advisory and co-architecture
+                  work on live partner platforms (such as BetterPresenting.ai) from applied AI
+                  demonstration prototypes.
+                </p>
 
                 {/* Two Crisp Navigation Banners */}
                 <div className="grid md:grid-cols-2 gap-4 mt-10">
@@ -903,8 +914,8 @@ export function App() {
                         View Full Enterprise Track Record (6 Mandates & Governance)
                       </div>
                       <div className="text-xs text-slate-600 mt-1">
-                        Includes Operating Model blueprint, 30-60-90 Scoper, and all{' '}
-                        {CERTIFICATION_BADGES.length} verified certifications.
+                        Includes Operating Model blueprint, 30-60-90 Scoper, and full credentials
+                        matrix.
                       </div>
                     </div>
                     <ArrowRight className="w-5 h-5 text-sky-700 shrink-0 group-hover:translate-x-1 transition-transform duration-250 ease-out" />
@@ -923,24 +934,46 @@ export function App() {
                         Executive Accreditations
                       </div>
                       <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950">
-                        Featured Credentials ({homeTopBadges.length} of {CERTIFICATION_BADGES.length})
+                        Selected Core Credentials
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-600 mt-1">
                         Core PMI governance, Microsoft Azure/AI, cybersecurity, and multi-cloud
                         GenAI highlights.
                       </p>
                     </div>
-                    <a
-                      href="#enterprise-credentials"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        navigateToView('enterprise', 'credentials');
-                      }}
-                      className="text-xs font-bold text-sky-700 hover:text-slate-950 transition-colors duration-250 ease-out inline-flex items-center space-x-1.5 shrink-0"
-                    >
-                      <span>View Full Matrix on Enterprise</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </a>
+                    <div className="flex flex-wrap items-center gap-3 text-xs font-bold shrink-0">
+                      <a
+                        href="#enterprise-credentials"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          navigateToView('enterprise', 'credentials');
+                        }}
+                        className="text-sky-700 hover:text-slate-950 transition-colors duration-250 ease-out inline-flex items-center space-x-1"
+                      >
+                        <span>Full Matrix on Enterprise</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </a>
+                      <span className="text-slate-300">|</span>
+                      <a
+                        href="https://learn.microsoft.com/en-us/users/tatshunleung-6120/credentials"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-700 hover:text-sky-700 transition-colors duration-250 ease-out inline-flex items-center space-x-1"
+                      >
+                        <span>Microsoft Learn</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                      <span className="text-slate-300">|</span>
+                      <a
+                        href="https://www.credly.com/badges/e059bc88-93f5-454d-b11e-68431d57427c/public_url"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-700 hover:text-sky-700 transition-colors duration-250 ease-out inline-flex items-center space-x-1"
+                      >
+                        <span>Credly</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    </div>
                   </div>
 
                   <BadgeGrid
@@ -1032,7 +1065,7 @@ export function App() {
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
                   <div>
                     <div className="text-xs font-bold uppercase tracking-widest text-sky-700 mb-1.5">
-                      Part A: Auditable Trust Workstations & Production AI SaaS
+                      Part A: Partner AI SaaS Advisory &amp; Demonstration Trust Workstations
                     </div>
                     <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-950 mb-3">
                       AI Lab & Live Workflow Architecture
@@ -1130,7 +1163,7 @@ export function App() {
                       <div className="max-w-3xl">
                         <div className="flex flex-wrap items-center gap-2 mb-3">
                           <span className="px-2.5 py-1 rounded bg-slate-950 text-sky-400 text-[11px] font-extrabold uppercase tracking-wider">
-                            Featured #1 Live Commercial SaaS
+                            Featured #1 Partner AI SaaS Advisory
                           </span>
                           <span className="px-2.5 py-1 rounded text-[11px] font-bold uppercase tracking-wider border text-sky-700 bg-slate-50 border-slate-200">
                             {featuredAiItem.category}
@@ -1300,6 +1333,14 @@ export function App() {
                     Interactive 3-Tier & Zone Blueprints Inside Each Card
                   </span>
                 </div>
+
+                <p className="mb-6 text-xs text-slate-500 leading-relaxed">
+                  <strong className="text-slate-700">Historical Employment Attribution:</strong>{' '}
+                  Part B Enterprise Delivery case studies and reported outcomes (including uptime,
+                  cost savings, and automation percentages) represent historical programmes led by
+                  Sam Leung in prior corporate employment roles, not guaranteed SLAs or contracts
+                  delivered under Tactical Scale.
+                </p>
 
                 <div className="grid md:grid-cols-2 gap-6">
                   {enterpriseItems.map((item) => (
@@ -2679,7 +2720,7 @@ export function App() {
               <strong className="text-slate-200">
                 Tat Shun Leung (Sam Leung) trading as Tactical Scale
               </strong>{' '}
-              (Sole Trader transitioning to UK Limited Company)
+              (Sole Trader)
             </p>
             <p className="text-slate-500">
               Greater London, United Kingdom | Principal Consultant: Sam Leung, PMP, DASSM |{' '}
@@ -2838,16 +2879,19 @@ function ExecutiveEndorsementsStrip() {
             Independent Stakeholder Validation
           </div>
           <h4 className="text-xl font-extrabold text-slate-950">
-            Verified Executive & Partner Endorsements
+            Client &amp; Colleague Endorsements
           </h4>
+          <p className="text-xs text-slate-500 mt-1">
+            Anonymised excerpts from public LinkedIn recommendations.
+          </p>
         </div>
         <a
-          href="https://linkedin.com/in/samgorleung"
+          href="https://www.linkedin.com/in/samgorleung/details/recommendations/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-xs font-bold text-sky-700 hover:text-slate-950 transition-colors duration-250 ease-out inline-flex items-center space-x-1 shrink-0"
         >
-          <span>Verify All 14+ on LinkedIn</span>
+          <span>View Public Recommendations on LinkedIn</span>
           <ArrowUpRight className="w-3.5 h-3.5" />
         </a>
       </div>

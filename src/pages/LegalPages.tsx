@@ -244,10 +244,12 @@ export function PrivacyPage() {
           3. Hosting Infrastructure &amp; Server Logs
         </h2>
         <p className="text-sm text-slate-600 leading-relaxed">
-          <strong className="text-slate-900">tactical-scale.com</strong> is hosted and served via{' '}
-          <strong className="text-slate-900">Cloudflare</strong>. When your browser requests static
-          pages or assets, Cloudflare automatically processes technical connection metadata (such as
-          IP address, request timestamp, requested URL, and user agent) strictly to deliver content
+          <strong className="text-slate-900">tactical-scale.com</strong> is hosted on{' '}
+          <strong className="text-slate-900">GitHub Pages</strong>, with{' '}
+          <strong className="text-slate-900">Cloudflare</strong> providing DNS routing and edge
+          security where applicable. When your browser requests static pages or assets, GitHub Pages
+          and Cloudflare automatically process limited technical connection metadata (such as IP
+          address, request timestamp, requested URL, and user agent) strictly to deliver content
           reliably, mitigate DDoS attacks, and maintain network security.
         </p>
       </section>
@@ -259,8 +261,9 @@ export function PrivacyPage() {
         <p className="text-sm text-slate-600 leading-relaxed">
           Tactical Scale does not deploy third-party advertising trackers, cross-site profiling
           pixels, behavioural analytics suites, or marketing cookies on tactical-scale.com. Only
-          strictly necessary edge security protections provided by Cloudflare (where required for
-          bot or DDoS mitigation) apply when serving static HTTP responses.
+          strictly necessary hosting and edge security protections provided by GitHub Pages and
+          Cloudflare (where required for bot or DDoS mitigation) apply when serving static HTTP
+          responses.
         </p>
       </section>
 
