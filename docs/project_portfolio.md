@@ -68,6 +68,7 @@
 * **Tech Stack:** Gemini API, React, TypeScript, Tailwind CSS
 * **Category:** RegTech & Financial Compliance
 * **Overview & Business Value:** A specialized analytical platform designed to cross-reference corporate governance disclosures and regulatory requirements across dual-market jurisdictions. The tool streamlines compliance verification by extracting key statutory obligations and highlighting discrepancies across complex regulatory filings.
+* **Devpost:** [Dual-Market Corporate Compliance Analytics on Devpost](https://devpost.com/software/dual-market-corporate-compliance-analytics)
 
 ### 9. CineFact AI: Serverless Video Intelligence & Multimodal Claim Verification Pipeline
 * **Role:** Co-Creator & Lead Architect (with Technical Engineering Partner)

@@ -598,6 +598,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     highlightMetric: 'Automated Dual-Jurisdiction Statutory Obligation Extraction',
     videoUrl: 'https://youtu.be/36Xfl-hmO9M?si=6ZawpjZ4yYWJ_XhT',
+    devpostUrl: 'https://devpost.com/software/dual-market-corporate-compliance-analytics',
   },
   {
     id: 'cinefact-ai',
