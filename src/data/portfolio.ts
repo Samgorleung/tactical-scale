@@ -75,6 +75,8 @@ export interface PortfolioItem {
   techOrSectorLabel: string;
   techStack: string[];
   overview: string;
+  cardHeadline?: string;
+  cardSummary?: string;
   blueprintVariant: BlueprintVariant;
   architectureFlow: ArchitectureStage[];
   impactStats?: ImpactStat[];
@@ -158,6 +160,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     overview:
       'Co-architected and advised on live partner AI platform tools powering BetterPresenting.ai (AskMerv), including Presentation Impact Analyst (PIA) and AI Speech Evaluator, with model fallback chains, FinOps token caps, and automated PPTX exports, alongside executive PMBOK and AI coaching for UK SMEs.',
+    cardHeadline: 'A talk finished, a clear evaluation straight away.',
+    cardSummary:
+      'Turns a presentation or speech into a clear, usable evaluation summary right away, instead of waiting days.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -213,6 +218,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     overview:
       'Hybrid AI post-trade settlement exception and CSDR Article 7 penalty triage workstation for SWIFT MT548 and ISO 20022 workflows. Uses the Firebase AI Logic Hybrid SDK with on-device Chrome Built-in AI (Gemini Nano 4) as a Zero-Trust Airlock for local triage, malformed payload repair, and PII masking with zero data egress, escalating only tokenized payloads to Cloud Gemini 4 Hydrogen for multi-leg netting notices and custody PDF parsing. Includes Gemini 3.8 Flash Lite TTS briefings, one-click ISO 20022 sese.023 XML cure exports, and a 380px Manifest V3 Chrome Extension side-panel.',
+    cardHeadline: 'Trade settlement errors, caught before they cost you.',
+    cardSummary:
+      'Catches mismatched trades early, so your team stops chasing errors by hand and avoids penalties.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -369,6 +377,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     overview:
       'High-footfall stadium concourses require rapid detection of physical hazards, particularly obstructed fire exits under the UK Regulatory Reform (Fire Safety) Order 2005, without overwhelming operations teams with false alerts. Tactical Scale designed an event-driven computer vision triage workflow that evaluates periodic concourse snapshots and short clips across four operational categories, applying strict confidence guardrails so ambiguous footage routes to human review instead of triggering false alarms.',
+    cardHeadline: 'Crowded stadium, blocked exits spotted in seconds.',
+    cardSummary:
+      'Spots blocked exits and crowd bottlenecks during busy events, and alerts the control room without flooding it with false alarms.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {

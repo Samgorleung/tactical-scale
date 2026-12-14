@@ -688,32 +688,91 @@ export function App() {
                   </span>
                 </div>
 
-                <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-slate-950 leading-[1.12] mb-5 max-w-4xl">
-                  Enterprise Delivery &{' '}
-                  <span className="text-sky-700">Applied AI Architecture.</span>
+                <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-950 leading-[1.12] mb-5 max-w-4xl">
+                  I keep complex IT projects on track and{' '}
+                  <span className="text-sky-700">
+                    build AI tools that work in real workplaces.
+                  </span>
                 </h1>
 
-                <p className="text-lg sm:text-xl text-slate-700 font-medium max-w-3xl mb-8 leading-relaxed">
-                  Principal-led regulated IT delivery across financial services, paired with
-                  schema-enforced AI engineering and production cloud modernization.
+                <p className="text-base sm:text-lg text-slate-700 font-medium max-w-3xl mb-8 leading-relaxed">
+                  Sam Leung, London-based IT project manager. 14+ years leading regulated financial
+                  services delivery, offering project advisory, AI workflow automation, and
+                  practical technical delivery.
                 </p>
 
-                <div className="flex flex-wrap items-center gap-4 mb-14">
-                  <button
-                    type="button"
-                    onClick={scrollToContact}
-                    className="px-6 py-3.5 rounded-lg bg-slate-950 hover:bg-slate-800 text-white font-semibold text-sm transition-all duration-250 ease-out hover:-translate-y-0.5 flex items-center space-x-2"
+                <div className="grid md:grid-cols-2 border border-slate-200 rounded-lg divide-y md:divide-y-0 md:divide-x divide-slate-200 bg-slate-50/70 mb-5">
+                  <div className="p-6 flex flex-col justify-between gap-5">
+                    <div>
+                      <div className="text-[10px] font-bold uppercase tracking-widest text-sky-700 mb-1.5">
+                        Route 01
+                      </div>
+                      <h2 className="text-lg sm:text-xl font-extrabold text-slate-950 mb-2">
+                        Project Advisory &amp; AI Delivery
+                      </h2>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        Need to steady a complex project, automate a slow workflow, or build a
+                        practical AI tool? I scope the work clearly, manage delivery, and hand over
+                        something your team can actually use.
+                      </p>
+                    </div>
+                    <div>
+                      <a
+                        href="mailto:sam@tactical-scale.com?subject=Tactical%20Scale%3A%20Project%20Advisory%20%26%20AI%20Delivery"
+                        className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-lg bg-slate-950 hover:bg-sky-700 text-white font-semibold text-xs sm:text-sm transition-all duration-250 ease-out hover:-translate-y-0.5"
+                      >
+                        <span>Discuss a project</span>
+                        <ArrowUpRight className="w-4 h-4 text-sky-400" />
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="p-6 flex flex-col justify-between gap-5">
+                    <div>
+                      <div className="text-[10px] font-bold uppercase tracking-widest text-sky-700 mb-1.5">
+                        Route 02
+                      </div>
+                      <h2 className="text-lg sm:text-xl font-extrabold text-slate-950 mb-2">
+                        UK Contract &amp; Statement of Work
+                      </h2>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        Fixed-scope Statements of Work or senior delivery leadership for UK teams. I
+                        step in with clear governance, keep stakeholders aligned, and deliver to
+                        plan.
+                      </p>
+                    </div>
+                    <div>
+                      <a
+                        href="mailto:sam@tactical-scale.com?subject=Tactical%20Scale%3A%20UK%20Contract%20%26%20Statement%20of%20Work"
+                        className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-lg bg-white hover:bg-slate-950 text-slate-950 hover:text-white border border-slate-300 hover:border-slate-950 font-semibold text-xs sm:text-sm transition-all duration-250 ease-out hover:-translate-y-0.5"
+                      >
+                        <span>Discuss a contract</span>
+                        <ArrowUpRight className="w-4 h-4 text-sky-700" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-xs sm:text-sm text-slate-600 mb-8">
+                  Hiring for a permanent senior Project or Delivery Manager?{' '}
+                  <a
+                    href="https://linkedin.com/in/samgorleung"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-sky-700 hover:text-slate-950 underline underline-offset-2 transition-colors duration-250 ease-out"
                   >
-                    <span>Book Discovery Call</span>
-                    <ArrowUpRight className="w-4 h-4 text-sky-400" />
-                  </button>
+                    View my full background and connect on LinkedIn.
+                  </a>
+                </p>
+
+                <div className="flex flex-wrap items-center gap-4 mb-12">
                   <a
                     href="#ai-lab"
                     onClick={(e) => {
                       e.preventDefault();
                       navigateToView('ai-lab');
                     }}
-                    className="px-6 py-3.5 rounded-lg bg-white hover:bg-slate-50 text-slate-900 font-semibold text-sm border border-slate-300 hover:border-sky-700 transition-all duration-250 ease-out hover:-translate-y-0.5 flex items-center space-x-2"
+                    className="px-6 py-3 rounded-lg bg-white hover:bg-slate-50 text-slate-900 font-semibold text-sm border border-slate-300 hover:border-sky-700 transition-all duration-250 ease-out hover:-translate-y-0.5 flex items-center space-x-2"
                   >
                     <span>Explore AI Lab</span>
                     <ArrowRight className="w-4 h-4 text-sky-700" />
@@ -724,7 +783,7 @@ export function App() {
                       e.preventDefault();
                       navigateToView('enterprise');
                     }}
-                    className="px-5 py-3.5 rounded-lg bg-slate-100 hover:bg-slate-200/70 text-slate-800 font-semibold text-sm border border-slate-200 transition-all duration-250 ease-out flex items-center space-x-2"
+                    className="px-5 py-3 rounded-lg bg-slate-100 hover:bg-slate-200/70 text-slate-800 font-semibold text-sm border border-slate-200 transition-all duration-250 ease-out flex items-center space-x-2"
                   >
                     <span>Enterprise Track Record</span>
                   </a>
@@ -1173,13 +1232,35 @@ export function App() {
                           {featuredAiItem.title}
                         </h2>
                         {featuredAiItem.subtitle && (
-                          <div className="text-xs sm:text-sm font-semibold text-sky-700 mt-1 mb-3">
+                          <div className="text-xs sm:text-sm font-semibold text-sky-700 mt-1 mb-2.5">
                             {featuredAiItem.subtitle}
                           </div>
                         )}
-                        <p className="text-sm text-slate-600 leading-relaxed">
-                          {featuredAiItem.overview}
-                        </p>
+                        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-700 py-2 border-t border-b border-slate-200 mb-3">
+                          <div>
+                            <span className="font-bold text-slate-900">Role: </span>
+                            <span>{featuredAiItem.role}</span>
+                          </div>
+                          {featuredAiItem.collaborator && (
+                            <div className="text-sky-700 font-semibold">
+                              <span>| with {featuredAiItem.collaborator}</span>
+                            </div>
+                          )}
+                        </div>
+                        {featuredAiItem.cardHeadline ? (
+                          <div className="space-y-1">
+                            <p className="text-sm sm:text-base font-bold text-slate-950 leading-snug">
+                              {featuredAiItem.cardHeadline}
+                            </p>
+                            <p className="text-sm text-slate-600 leading-relaxed">
+                              {featuredAiItem.cardSummary || featuredAiItem.overview}
+                            </p>
+                          </div>
+                        ) : (
+                          <p className="text-sm text-slate-600 leading-relaxed">
+                            {featuredAiItem.overview}
+                          </p>
+                        )}
                       </div>
 
                       <div className="flex flex-wrap items-center gap-2.5 shrink-0">
@@ -2213,7 +2294,8 @@ export function App() {
               {activeBlueprintItem.blueprintVariant === 'ai-pipeline' && (
                 <>
                   {(activeBlueprintItem.triageMatrix?.length ||
-                    activeBlueprintItem.evidenceGallery?.length) && (
+                    activeBlueprintItem.evidenceGallery?.length ||
+                    activeBlueprintItem.cardHeadline) && (
                     <div className="bg-white border border-slate-200 rounded-lg p-5">
                       <div className="text-[10px] font-bold uppercase tracking-widest text-sky-700 mb-1.5">
                         Operational Context & Guardrail Summary
@@ -2994,7 +3076,16 @@ function PortfolioCard({
         </div>
 
         {/* Overview & Business Value */}
-        <p className="text-sm text-slate-600 leading-relaxed mb-5">{item.overview}</p>
+        {item.cardHeadline ? (
+          <div className="mb-5 space-y-1.5">
+            <p className="text-sm font-bold text-slate-950 leading-snug">{item.cardHeadline}</p>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              {item.cardSummary || item.overview}
+            </p>
+          </div>
+        ) : (
+          <p className="text-sm text-slate-600 leading-relaxed mb-5">{item.overview}</p>
+        )}
       </div>
 
       <div>
