@@ -111,6 +111,7 @@ interface CertificationBadge {
   name: string;
   shortName?: string;
   tier: string;
+  date?: string;
   imageUrl: string;
   verifyUrl?: string;
 }
@@ -222,6 +223,16 @@ const CERTIFICATION_BADGES: CertificationBadge[] = [
     tier: 'Advanced Certification',
     imageUrl: '/Badges/make-advanced.png',
     verifyUrl: 'https://www.credly.com/badges/b809f959-5be5-4fe0-ab63-4f51c95a6c90/public_url',
+  },
+  {
+    issuer: 'Nebius Academy',
+    code: 'Nebius Agentic AI Builder',
+    name: 'Nebius Agentic AI Builder (Associate)',
+    shortName: 'Agentic AI Builder Associate',
+    tier: 'Associate Certification',
+    date: 'Dec 2026',
+    imageUrl: '/Badges/nebius-agentic-ai-builder.png',
+    verifyUrl: 'https://www.credly.com/badges/186f29a6-a286-4033-b650-45f50df3d03d/public_url',
   },
   {
     issuer: 'Google Cloud',
