@@ -8,6 +8,8 @@ const ssrDir = path.join(rootDir, 'dist-ssr');
 const templatePath = path.join(distDir, 'index.html');
 const ssrEntryPath = path.join(ssrDir, 'entry-server.js');
 
+const SITE_ORIGIN = 'https://tactical-scale.com';
+
 const ROUTES = [
   { route: '/', outputPath: path.join(distDir, 'index.html') },
   { route: '/privacy', outputPath: path.join(distDir, 'privacy', 'index.html') },
@@ -40,6 +42,8 @@ try {
       throw new Error(`Prerender produced empty HTML for route ${route}`);
     }
 
+    const routeUrl = route === '/' ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${route}`;
+
     let pageHtml = template
       .replace(
         '<div id="root"></div>',
@@ -49,6 +53,26 @@ try {
       .replace(
         /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/?>/i,
         () => `<meta name="description" content="${escapeHtmlAttr(description)}" />`
+      )
+      .replace(
+        /<meta\s+property="og:url"\s+content="[\s\S]*?"\s*\/?>/i,
+        () => `<meta property="og:url" content="${escapeHtmlAttr(routeUrl)}" />`
+      )
+      .replace(
+        /<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/?>/i,
+        () => `<meta property="og:title" content="${escapeHtmlAttr(title)}" />`
+      )
+      .replace(
+        /<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/?>/i,
+        () => `<meta property="og:description" content="${escapeHtmlAttr(description)}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:title"\s+content="[\s\S]*?"\s*\/?>/i,
+        () => `<meta name="twitter:title" content="${escapeHtmlAttr(title)}" />`
+      )
+      .replace(
+        /<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/?>/i,
+        () => `<meta name="twitter:description" content="${escapeHtmlAttr(description)}" />`
       );
 
     if (pageHtml.includes('<div id="root"></div>')) {
