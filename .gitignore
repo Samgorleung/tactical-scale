@@ -31,3 +31,9 @@ dist-ssr
 # Local private context folder (never pushed to GitHub)
 private_docs/
 
+# Playwright artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
