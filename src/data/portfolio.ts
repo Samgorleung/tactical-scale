@@ -102,13 +102,13 @@ export const FILTER_TABS: {
   {
     id: 'all',
     label: 'All Portfolio & Mandates',
-    shortLabel: 'All (15)',
+    shortLabel: 'All (16)',
     description: 'Complete track record across applied AI systems and tier-one enterprise transformation.',
   },
   {
     id: 'ai-systems',
     label: 'Applied AI Systems & Technical Builds',
-    shortLabel: 'Part A: Applied AI (9)',
+    shortLabel: 'Part A: Applied AI (10)',
     description: 'Production-grade agentic workflows, Trust Workstations, and AI coaching engagements.',
   },
   {
@@ -131,9 +131,9 @@ export const FILTER_TABS: {
   },
   {
     id: 'multimodal-web',
-    label: 'Multimodal & GenMedia Systems',
-    shortLabel: 'Multimodal & GenMedia',
-    description: 'Real-time voice/video agents, serverless video verification pipelines, and interactive web applications.',
+    label: 'Multimodal & Vision Systems',
+    shortLabel: 'Multimodal & Vision',
+    description: 'Computer vision safety triage workflows and real-time voice/text interview agents.',
   },
 ];
 
@@ -275,6 +275,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     overview:
       'Auditable non-custodial MCP workstation built on live Tangem MCP beta schemas with a Portfolio Health Dashboard, a GoPlus Security pre-flight risk gate (RED/AMBER/GREEN), a 6-step dry-run Autopilot Demo, and a strict hardware-signing intent flow that keeps private keys off the model.',
+    cardHeadline: 'Risky crypto transfers blocked before you sign.',
+    cardSummary:
+      'Checks wallet holdings and screens target tokens for scams in a safe dry run, while keeping private keys strictly on your physical hardware card.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -327,6 +330,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ],
     overview:
       'Enterprise stage-gate project assurance and compliance intelligence workstation covering GDPR, Security, AI Ethics, and PMO governance. Adapted from open-source UK IPA Scout foundations into TypeScript with persistent Firestore project sessions, strict security rules, and structured PDF assurance reporting.',
+    cardHeadline: 'Project risks spotted before a steering committee meets.',
+    cardSummary:
+      'Reviews delivery documents against GDPR, security, AI ethics, and PMO checklists, producing a clear PDF sign-off report for each stage gate.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -446,6 +452,62 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     highlightMetric: '4-Category Vision Triage with Confirmed-Incident Filter & Human Review Guardrail',
   },
   {
+    id: 'forgeclarify',
+    title: 'ForgeClarify',
+    subtitle: 'Atlassian Forge Custom UI & Native Rovo Agent Requirement Auditor',
+    track: 'ai-systems',
+    trackLabel: 'Part A: Trust Workstation',
+    role: 'Creator & Lead Architect',
+    category: 'AI Product & Agile Governance',
+    filterGroups: ['all', 'ai-systems', 'agile-advisory'],
+    techOrSectorLabel: 'Tech Stack',
+    techStack: [
+      'Atlassian Forge Custom UI',
+      'Native Rovo Agent',
+      'Gemini 4-Tier Fallback Chain',
+      'Confluence & Jira APIs',
+      'TypeScript & React',
+    ],
+    overview:
+      'Solo Atlassian Codegeist 2026 build engineered on Atlassian Forge Custom UI with a native Rovo Agent exposing audit-requirement-spec and create-jira-backlog-issue actions directly inside Confluence and Jira. Routes structured requirement audits through a resilient Gemini fallback chain (gemini-helium -> gemini-4-hydrogen -> gemini-3.8-flash -> gemini-3.6-flash) with 21s timeout resilience, explicit human approval gates before issue creation, and real tenant Jira URL resolution.',
+    cardHeadline: 'Vague specs caught inside Confluence, before dev starts.',
+    cardSummary:
+      'Audits requirements directly in Confluence and Jira via a native Rovo Agent, flagging gaps and drafting backlog tickets with human approval before anything is created.',
+    blueprintVariant: 'ai-pipeline',
+    architectureFlow: [
+      {
+        step: '01',
+        title: 'Confluence Spec Intake',
+        detail:
+          'Atlassian Forge Custom UI and native Rovo Agent action (audit-requirement-spec) ingest Confluence requirement specs directly inside the tenant workspace.',
+      },
+      {
+        step: '02',
+        title: '4-Tier Gemini Fallback',
+        detail:
+          'Runs structured requirement audits across gemini-helium -> gemini-4-hydrogen -> gemini-3.8-flash -> gemini-3.6-flash with 21s timeout resilience.',
+      },
+      {
+        step: '03',
+        title: 'Human Approval Gate',
+        detail:
+          'Surfaces ambiguity flags, edge cases, and drafted backlog tickets for explicit human approval before any Jira issue is created.',
+      },
+      {
+        step: '04',
+        title: 'Tenant Jira Dispatch',
+        detail:
+          'Native Rovo Agent action (create-jira-backlog-issue) creates approved Jira backlog tickets with real tenant Jira URL resolution.',
+      },
+    ],
+    organizationOrEvent: 'Atlassian Codegeist 2026',
+    highlightMetric:
+      'Native Forge & Rovo Agent (audit-requirement-spec & create-jira-backlog-issue) with 4-Tier Gemini Fallback & 21s Timeout Resilience',
+    videoUrl: 'https://youtu.be/fQaHFPCmQVw',
+    repoUrl: 'https://github.com/Samgorleung/forgeclarify',
+    devpostUrl: 'https://devpost.com/software/forgeclarify',
+  },
+  {
     id: 'sprint-clarify',
     title: 'SprintClarify',
     subtitle: 'Agile Backlog & Dependency Decomposition Engine',
@@ -459,6 +521,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     techStack: ['Gemini 3.8 Flash', 'React 19', 'TypeScript', 'Tailwind CSS', 'Typed JSON Schemas'],
     overview:
       'Decomposes product requirements into sprint-ready stories, acceptance criteria, dependency graphs, and risk flags. Enforces strict Gemini JSON schemas to eliminate vague backlogs.',
+    cardHeadline: 'Rough notes turned into clean sprint tickets, fast.',
+    cardSummary:
+      'Standalone web tool for teams scoping work outside Jira, turning messy briefs into structured requirements and edge-case checks.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -500,6 +565,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     techStack: ['Gemma 4', 'Gemini 3.7 Flash', 'Google Cloud Run', 'Containerized Microservices'],
     overview:
       'Autonomous Cloud Run auditing agent combining Gemma 4 and Gemini 3.7 Flash. Evaluates system configurations against cybersecurity frameworks and generates automated remediation logs.',
+    cardHeadline: 'Security and GDPR gaps caught before an audit does.',
+    cardSummary:
+      'Reviews system setups and policies against cybersecurity and GDPR rules automatically, generating a prioritised list of fixes for engineering teams.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -543,6 +611,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     techStack: ['Gemini 3.1 Pro', 'Gemini 2.5 Live', 'Firebase', 'React', 'Tailwind CSS'],
     overview:
       'Low-latency voice and text interview simulator built for the Google Gemini Live Agent Challenge. Pairs adaptive interviewing with structured rubric coaching analytics.',
+    cardHeadline: 'Realistic interview practice with clear, structured feedback.',
+    cardSummary:
+      'Runs live voice and text mock interviews that adapt to your answers, then scores your responses against clear role competencies so you know what to improve.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -584,6 +655,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     techStack: ['Gemini API', 'React', 'TypeScript', 'Tailwind CSS'],
     overview:
       'Cross-references corporate governance disclosures across dual-market jurisdictions using Gemini APIs. Extracts statutory obligations and flags regulatory filing discrepancies automatically.',
+    cardHeadline: 'Cross-border filing gaps flagged without manual line checks.',
+    cardSummary:
+      'Compares corporate disclosures against rulebooks across two jurisdictions side by side, pulling out statutory duties and highlighting mismatches automatically.',
     blueprintVariant: 'ai-pipeline',
     architectureFlow: [
       {
@@ -610,48 +684,6 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     highlightMetric: 'Automated Dual-Jurisdiction Statutory Obligation Extraction',
     videoUrl: 'https://youtu.be/36Xfl-hmO9M?si=6ZawpjZ4yYWJ_XhT',
     devpostUrl: 'https://devpost.com/software/dual-market-corporate-compliance-analytics',
-  },
-  {
-    id: 'cinefact-ai',
-    title: 'CineFact AI',
-    subtitle: 'Serverless Video Intelligence & Multimodal Claim Verification Pipeline',
-    track: 'ai-systems',
-    trackLabel: 'Part A: Applied AI Build',
-    role: 'Co-Creator & Lead Architect',
-    collaborator: 'Technical Engineering Partner',
-    category: 'Real-Time Multimodal AI',
-    filterGroups: ['all', 'ai-systems', 'multimodal-web'],
-    techOrSectorLabel: 'Tech Stack',
-    techStack: ['Gemini API', 'Serverless Video Intelligence', 'Firestore', 'React', 'TypeScript'],
-    overview:
-      'Serverless video intelligence pipeline extracting factual assertions from live streams. Cross-references claims in parallel against authoritative knowledge bases for media compliance.',
-    blueprintVariant: 'ai-pipeline',
-    architectureFlow: [
-      {
-        step: '01',
-        title: 'Video Stream Ingestion',
-        detail: 'Captures multimodal video segments, audio, and timestamped assertions.',
-      },
-      {
-        step: '02',
-        title: 'Parallel Claim Extraction',
-        detail: 'Gemini API structures verifiable factual claims per scene.',
-      },
-      {
-        step: '03',
-        title: 'Serverless + Firestore',
-        detail: 'Runs parallel fact-checking workers backed by Firestore state.',
-      },
-      {
-        step: '04',
-        title: 'Verified Broadcast Feed',
-        detail: 'Outputs timestamped verification verdicts and compliance evidence.',
-      },
-    ],
-    highlightMetric: 'Parallel Claim Extraction & Multimodal Video Verification',
-    videoUrl: 'https://youtu.be/eYbYHq_tyJk?si=n46zCM44sLjokhmt',
-    repoUrl: 'https://github.com/Samgorleung/cinefact-ai',
-    devpostUrl: 'https://devpost.com/software/cinefact-ai',
   },
 
   // Part B: Enterprise Transformation & Regulatory Delivery

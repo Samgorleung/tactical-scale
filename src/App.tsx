@@ -28,7 +28,7 @@ const AI_SUB_FILTERS: { id: AiSubFilterId; label: string; description: string }[
     id: 'agile-advisory',
     label: 'SaaS, Agile & Advisory',
     description:
-      'BetterPresenting.ai engineering, Gatekeeper stage-gate assurance, and SprintClarify backlog governance.',
+      'BetterPresenting.ai engineering, Gatekeeper stage-gate assurance, ForgeClarify, and SprintClarify.',
   },
   {
     id: 'regtech-security',
@@ -39,7 +39,7 @@ const AI_SUB_FILTERS: { id: AiSubFilterId; label: string; description: string }[
   {
     id: 'multimodal-web',
     label: 'Multimodal Systems',
-    description: 'Low-latency Gemini voice interviewers and serverless video claim verification pipelines.',
+    description: 'Computer vision concourse hazard triage and low-latency Gemini voice interview systems.',
   },
 ];
 
@@ -1891,9 +1891,8 @@ export function App() {
                             Commercial AI SaaS Engineering (BetterPresenting.ai)
                           </span>
                           , <span className="text-white font-semibold">ClearingPulse</span>,{' '}
-                          <span className="text-white font-semibold">SprintClarify</span>,{' '}
-                          <span className="text-white font-semibold">EchoHire</span>, and{' '}
-                          <span className="text-white font-semibold">CineFact AI</span>.
+                          <span className="text-white font-semibold">SprintClarify</span>, and{' '}
+                          <span className="text-white font-semibold">EchoHire</span>.
                         </p>
                       </div>
 

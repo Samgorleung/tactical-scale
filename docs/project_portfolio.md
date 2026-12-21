@@ -1,13 +1,13 @@
 # Tactical Scale: Project Portfolio & Delivery Track Record
 
-## Part A: Applied AI Systems & Technical Builds
+## Part A: Applied AI Systems & Technical Builds (10 Builds: 1 Featured + 9 Grid)
 
 ### 1. Commercial AI SaaS Engineering & Advisory
 * **Role:** Principal Consultant & Technical Advisor (supported by Technical Engineering Partner)
 * **Tech Stack:** Gemini Fallback Chains, FinOps Token Caps, React 19 & TypeScript, Firebase Auth & Share Gates, Automated PPTX Export, UK SME AI Advisory
 * **Category:** Technical Advisory & Production Support
-* **Overview & Business Value:** Co-architected and stabilized production B2B AI SaaS tools powering BetterPresenting.ai (AskMerv), including Presentation Impact Analyst (PIA) and AI Speech Evaluator, with model fallback chains, FinOps token caps, UK-region containerized API telemetry, and automated branded PPTX exports, alongside executive PMBOK and AI coaching for UK SMEs.
-* **Highlight Metric:** Production B2B AI SaaS Delivery with FinOps Guardrails & UK SME AI Coaching
+* **Overview & Business Value:** Co-architected and advised on live partner AI platform tools powering BetterPresenting.ai (AskMerv), including Presentation Impact Analyst (PIA) and AI Speech Evaluator, with model fallback chains, FinOps token caps, UK-region containerized API telemetry, and automated branded PPTX exports, alongside executive PMBOK and AI coaching for UK SMEs.
+* **Highlight Metric:** Live Partner AI Platform Advisory & Co-Architecture (BetterPresenting.ai) with FinOps Guardrails & UK SME Coaching
 * **Live Product:** [BetterPresenting.ai](https://www.betterpresenting.ai/home?ref=tactical-scale)
 
 ### 2. ClearingPulse
@@ -38,16 +38,33 @@
 * **Highlight Metric:** 4-Domain Stage-Gate Assurance (GDPR, Security, AI Ethics & PMO) with PDF Reporting
 * **GitHub Repo:** [Samgorleung/gatekeeper-enterprise](https://github.com/Samgorleung/gatekeeper-enterprise)
 
-### 5. SprintClarify: Agile Backlog & Dependency Decomposition Engine
+### 5. Automated Matchday Concourse Safety & Dispatch Triage
+* **Role:** Creator & Lead Architect
+* **Tech Stack:** Viso Now, Make.com, Slack, monday.com, Computer Vision, Operational Governance
+* **Category:** Real-Time Multimodal AI
+* **Overview & Business Value:** Event-driven computer vision triage workflow for high-footfall stadium concourses under the UK Regulatory Reform (Fire Safety) Order 2005. Evaluates periodic snapshots and short clips across four operational categories (Blocked Exit, Unattended Bag, Floor Spill, Queue Surge) with a Confirmed Incident Only Make.com webhook filter so ambiguous footage routes to human triage instead of flooding Slack (#concourse-ops-alerts) and monday.com (Matchday Concourse Ops) with false alarms. Private no-code workflow (no public repo or live demo).
+* **Highlight Metric:** 4-Category Vision Triage with Confirmed-Incident Filter & Human Review Guardrail
+
+### 6. ForgeClarify: Atlassian Forge Custom UI & Native Rovo Agent Requirement Auditor
+* **Role:** Creator & Lead Architect (Solo Build, Atlassian Codegeist 2026)
+* **Tech Stack:** Atlassian Forge Custom UI, Native Rovo Agent, Gemini 4-Tier Fallback Chain, Confluence & Jira APIs, TypeScript & React
+* **Category:** AI Product & Agile Governance
+* **Overview & Business Value:** Solo Atlassian Codegeist 2026 Trust Workstation built on Atlassian Forge Custom UI with a native Rovo Agent exposing audit-requirement-spec and create-jira-backlog-issue actions directly inside Confluence and Jira. Routes structured requirement audits through a resilient Gemini fallback chain (gemini-helium -> gemini-4-hydrogen -> gemini-3.8-flash -> gemini-3.6-flash) with 21s timeout resilience, explicit human approval before issue creation, and real tenant Jira URL resolution.
+* **Highlight Metric:** Native Forge & Rovo Agent (audit-requirement-spec & create-jira-backlog-issue) with 4-Tier Gemini Fallback & 21s Timeout Resilience
+* **GitHub Repo:** [Samgorleung/forgeclarify](https://github.com/Samgorleung/forgeclarify)
+* **Devpost:** [ForgeClarify on Devpost](https://devpost.com/software/forgeclarify)
+* **Demo Video:** [ForgeClarify Demo](https://youtu.be/fQaHFPCmQVw)
+
+### 7. SprintClarify: Agile Backlog & Dependency Decomposition Engine
 * **Role:** Co-Creator & Lead Architect (with Technical Engineering Partner)
 * **Tech Stack:** Gemini 3.8 Flash, React 19, TypeScript, Tailwind CSS, Typed JSON Schemas
 * **Category:** AI Product & Agile Governance
-* **Overview & Business Value:** SprintClarify enforces structured engineering planning before code generation. The platform ingests high-level product requirements and decomposes them into granular, sprint-ready user stories complete with acceptance criteria, dependency graphs, and technical risk flags. By enforcing strict JSON schema outputs from Gemini models, it eliminates vague backlog items and accelerates sprint planning for agile delivery teams.
+* **Overview & Business Value:** Standalone web tool for teams scoping work outside Jira. Ingests messy briefs and product requirements and decomposes them into granular, sprint-ready user stories complete with acceptance criteria, dependency graphs, and edge-case checks using strict Gemini JSON schemas.
 * **GitHub Repo:** [Samgorleung/sprint-clarify](https://github.com/Samgorleung/sprint-clarify)
 * **Devpost:** [SprintClarify on Devpost](https://devpost.com/software/sprintclarify)
 * **Demo Video:** [SprintClarify Demo](https://www.youtube.com/watch?v=X1Wsjzx7cpM)
 
-### 6. GuardianAI: Autonomous Compliance & Security Auditing Agent
+### 8. GuardianAI: Autonomous Compliance & Security Auditing Agent
 * **Role:** Co-Creator & Security Architect
 * **Tech Stack:** Gemma 4, Gemini 3.7 Flash, Google Cloud Run, Containerized Microservices
 * **Category:** Agentic AI & Cybersecurity Compliance
@@ -56,28 +73,19 @@
 * **Devpost:** [GuardianAI on Devpost](https://devpost.com/software/guardianai-0uhawp)
 * **Demo Video:** [GuardianAI Demo](https://www.youtube.com/watch?v=4gXi8fSt7gA)
 
-### 7. EchoHire: Adaptive Dual-Mode AI Career Coach & Interviewer
+### 9. EchoHire: Adaptive Dual-Mode AI Career Coach & Interviewer
 * **Role:** Co-Creator & AI Systems Lead (with Technical Engineering Partner)
 * **Tech Stack:** Gemini 3.1 Pro, Gemini 2.5 Live, Firebase, React, Tailwind CSS
 * **Category:** Real-Time Multimodal AI
 * **Overview & Business Value:** Developed for the Google Gemini Live Agent Challenge, EchoHire provides low-latency voice and text interview simulations. It operates in two distinct modes: an interactive interviewer that adapts follow-up questions in real time based on candidate responses, and an analytical career coach that evaluates transcripts against structured competency rubrics to provide actionable feedback.
 * **Devpost:** [EchoHire on Devpost](https://devpost.com/software/festival-card-agent)
 
-### 8. Dual-Market Corporate Compliance Analytics
+### 10. Dual-Market Corporate Compliance Analytics
 * **Role:** Co-Creator & Compliance Lead
 * **Tech Stack:** Gemini API, React, TypeScript, Tailwind CSS
 * **Category:** RegTech & Financial Compliance
 * **Overview & Business Value:** A specialized analytical platform designed to cross-reference corporate governance disclosures and regulatory requirements across dual-market jurisdictions. The tool streamlines compliance verification by extracting key statutory obligations and highlighting discrepancies across complex regulatory filings.
 * **Devpost:** [Dual-Market Corporate Compliance Analytics on Devpost](https://devpost.com/software/dual-market-corporate-compliance-analytics)
-
-### 9. CineFact AI: Serverless Video Intelligence & Multimodal Claim Verification Pipeline
-* **Role:** Co-Creator & Lead Architect (with Technical Engineering Partner)
-* **Tech Stack:** Gemini API, Serverless Video Intelligence, Firestore, React, TypeScript
-* **Category:** Real-Time Multimodal AI
-* **Overview & Business Value:** A high-throughput serverless multimodal verification engine that analyzes video streams in real time, extracting factual assertions and cross-referencing them against authoritative knowledge bases with low-latency parallel claim verification. Designed for broadcast media verification and automated digital compliance workflows.
-* **GitHub Repo:** [Samgorleung/cinefact-ai](https://github.com/Samgorleung/cinefact-ai)
-* **Devpost:** [CineFact AI on Devpost](https://devpost.com/software/cinefact-ai)
-* **Demo Video:** [CineFact AI Demo](https://youtu.be/eYbYHq_tyJk?si=n46zCM44sLjokhmt)
 
 ---
 
