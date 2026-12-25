@@ -727,7 +727,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
         ],
         emphasis: 'light',
         focusSummary:
-          'Directs omnichannel Hong Kong claims intake across 1.55M+ policy records via mobile, CRM APIs, hospital portals, and an interim bancassurance TPA routing portal prior to core integration.',
+          'Connects the standalone Hospital Provider Portal to the core claims platform alongside the Digital Claims submission journey across the customer mobile app and Salesforce CRM, plus an interim bancassurance TPA routing portal prior to core integration.',
         governanceControls: ['API Contract Validation', 'Hospital Provider Onboarding', 'Interim TPA Sync'],
       },
       {
@@ -764,7 +764,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
         step: '01',
         title: 'Phase 1: India Vendor Reset & 4 Workstreams',
         detail:
-          'Stabilised Hong Kong Life & General Insurance (1.55M+ records), Hospital Provider Portal, and Mobile/CRM APIs with the India offshore delivery vendor, burning down 1,500+ post-live issues in 6 months.',
+          'Stabilised 1.55M+ Hong Kong Life policy records and General Insurance claims alongside the standalone Hospital Provider Portal connected to the core claims platform and the Digital Claims submission journey across the customer mobile app and Salesforce CRM with the India offshore vendor, burning down 1,500+ post-live issues in 6 months.',
       },
       {
         step: '02',
@@ -968,7 +968,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
     id: 'swiss-private-bank-governance',
     title: 'Swiss Private Bank: Regulated Infrastructure Migration & GSI Governance',
-    subtitle: 'Private-Banking Confidentiality, Change-Control Compliance & Controlled Cutover (Hong Kong)',
+    subtitle: 'Private-Banking Confidentiality, Change-Control Compliance & Controlled Cutover (Hong Kong & Singapore)',
     track: 'enterprise-delivery',
     trackLabel: 'Part B: Enterprise Delivery',
     role: 'Deputy Project Manager (Microsoft Gold Partner / GSI)',
@@ -983,32 +983,32 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       'Microsoft Exchange Infrastructure',
     ],
     overview:
-      'Coordinated a 9-month regulated messaging infrastructure migration for a Swiss private bank in Hong Kong as Deputy Project Manager at a Microsoft Gold Partner working alongside a Global System Integrator (GSI) lead. Enforced private-banking data confidentiality, formal change-control gates, and structured readiness rehearsals for a controlled production cutover.',
+      'Coordinated a 9-month cross-border regulated messaging infrastructure migration across Hong Kong and Singapore offices for a Swiss private bank as Deputy Project Manager at a Microsoft Gold Partner working alongside a Global System Integrator (GSI) lead. Deployed two technical consultants to Singapore while enforcing private-banking data confidentiality, formal change-control gates, and readiness rehearsals for a controlled production cutover.',
     blueprintVariant: 'infra-stack',
     topologyLayers: [
       {
         layer: 'ZONE 01',
         label: 'Private-Banking Confidentiality & Baseline',
         nodes: [
-          'Regulated Wealth Messaging Estate',
+          'Hong Kong & Singapore Offices',
           'Data Confidentiality Boundaries',
           'GSI & Partner Scope Alignment',
         ],
         emphasis: 'light',
         focusSummary:
-          'Establishes strict private-banking data confidentiality boundaries, stakeholder responsibilities, and infrastructure baselines across Microsoft Gold Partner engineers and Global System Integrator leadership.',
+          'Establishes strict private-banking data confidentiality boundaries, stakeholder responsibilities, and infrastructure baselines across Hong Kong and Singapore offices with Microsoft Gold Partner engineers and Global System Integrator leadership.',
       },
       {
         layer: 'ZONE 02',
-        label: 'Change-Control & Readiness Governance',
+        label: 'Change-Control & Cross-Border Readiness',
         nodes: [
           'Formal Change-Control Gates',
           'Milestone & RAID Tracking',
-          'Cross-Team Cutover Rehearsals',
+          '2 Consultants Deployed to Singapore',
         ],
         emphasis: 'light',
         focusSummary:
-          'Drives disciplined milestone tracking, RAID remediation, formal change-board approvals, and pre-cutover verification between GSI programme management and private-banking IT owners.',
+          'Drives disciplined milestone tracking, RAID remediation, formal change-board approvals, on-site deployment of two technical consultants to Singapore, and pre-cutover verification between GSI programme management and private-banking IT owners.',
       },
       {
         layer: 'ZONE 03',
@@ -1020,7 +1020,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
         ],
         emphasis: 'dark',
         focusSummary:
-          'Executes a controlled production cutover and formal operational handover with verified Global System Integrator Project Manager sign-off.',
+          'Executes a controlled production cutover and formal operational handover across Hong Kong and Singapore with verified Global System Integrator Project Manager sign-off.',
       },
     ],
     architectureFlow: [
@@ -1028,7 +1028,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
         step: '01',
         title: 'Confidentiality & Scope Baseline',
         detail:
-          'Aligned private-banking data handling rules, engineering dependencies, and GSI workstream plans.',
+          'Aligned private-banking data handling rules, engineering dependencies, and GSI workstream plans across Hong Kong and Singapore.',
       },
       {
         step: '02',
@@ -1038,15 +1038,15 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       },
       {
         step: '03',
-        title: 'Cutover Readiness & Dry Runs',
+        title: 'Singapore Deployment & Cutover Readiness',
         detail:
-          'Verified transition runbooks, fallback procedures, and technical readiness prior to production windows.',
+          'Coordinated and deployed two technical consultants to Singapore, verifying transition runbooks, fallback procedures, and readiness prior to production windows.',
       },
       {
         step: '04',
         title: 'Controlled Cutover & Handover',
         detail:
-          'Completed the 9-month regulated migration smoothly with verified GSI Project Manager endorsement.',
+          'Completed the 9-month cross-border regulated migration smoothly with verified GSI Project Manager endorsement.',
       },
     ],
     testimonials: [
@@ -1056,8 +1056,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
         authorRole: 'Project Manager, Global System Integrator',
       },
     ],
-    organizationOrEvent: 'Hong Kong | Microsoft Gold Partner & Global System Integrator Delivery',
-    highlightMetric: '9-Month Regulated Private-Banking Migration Delivered with Zero-Surprise Execution',
+    organizationOrEvent: 'Hong Kong & Singapore | Microsoft Gold Partner & Global System Integrator Delivery',
+    highlightMetric: '9-Month Cross-Border Hong Kong & Singapore Private-Banking Migration with Zero-Surprise Execution',
   },
   {
     id: 'global-media-cloud-assessment',
@@ -1286,6 +1286,6 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
     days90:
       'Audit-ready handover verification, controlled production cutover, and 100% on-schedule compliance sign-off.',
     proof:
-      'Compliance Proof: Cleared Tier-1 UK Exchange EOL risk gates on schedule, coordinated a 9-month Swiss private bank migration alongside a Global System Integrator with controlled cutover governance, and built Dual-Market Compliance Analytics.',
+      'Compliance Proof: Cleared Tier-1 UK Exchange EOL risk gates on schedule, coordinated a 9-month Hong Kong and Singapore Swiss private bank migration alongside a Global System Integrator with controlled cutover governance, and built Dual-Market Compliance Analytics.',
   },
 ];
