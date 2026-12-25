@@ -110,10 +110,11 @@
 * **Sector:** Actuarial Systems & Cloud Infrastructure
 * **Overview & Business Value:** Led from the Group Global Office (HQ), managing the full production migration of mission-critical Prophet Professional actuarial applications across all 18 APAC offices onto Microsoft Azure while clearing formal IT, Security, Regulatory, Risk, and Legal governance gates alongside UAT and cutover execution.
 
-### 4. UK Commercial Licensing & AWRS Regulatory Compliance (Confidential UK Commercial & Hospitality Operator)
-* **Role:** Compliance & Delivery Lead
-* **Sector:** UK Retail, Wholesale & Regulatory Compliance
-* **Overview & Business Value:** Successfully managed complex UK statutory applications, including local authority Premises Licenses and HMRC Alcohol Wholesaler Registration Scheme (AWRS) compliance for a Confidential UK Commercial & Hospitality Operator. Prepared comprehensive operating schedules, due diligence frameworks, and audit trails to secure full regulatory approval.
+### 4. Swiss Private Bank: Regulated Infrastructure Migration & GSI Governance
+* **Role:** Deputy Project Manager (Microsoft Gold Partner / GSI)
+* **Scope Boundary:** Hong Kong | Microsoft Gold Partner & Global System Integrator Delivery (9-Month Regulated Cycle)
+* **Sector:** Private Banking & GSI Infrastructure Governance
+* **Overview & Business Value:** Coordinated a 9-month regulated messaging infrastructure migration for a Swiss private bank in Hong Kong as Deputy Project Manager at a Microsoft Gold Partner working alongside a Global System Integrator (GSI) lead. Enforced private-banking data confidentiality, formal change-control gates, RAID tracking, and pre-cutover readiness rehearsals to execute a controlled production cutover and formal handover backed by verified GSI Project Manager endorsement.
 
 ### 5. Global Cloud Assessment (Assessment Only) | Global Media & Digital Communications Network
 * **Role:** Project Manager, Cloud Assessment

@@ -898,7 +898,7 @@ export function App() {
                       </p>
                     </div>
                     <div className="pt-3 border-t border-slate-200 text-xs font-semibold text-slate-500">
-                      UK Regulatory (HMRC AWRS) & Partner Subcontracting
+                      Regulated Financial Services &amp; GSI Partner Subcontracting
                     </div>
                   </div>
                 </div>
@@ -1418,7 +1418,7 @@ export function App() {
                       6 Verified Mandates (Anonymised Public Summary)
                     </h2>
                     <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-950">
-                      Core Insurance, Clearing, Azure Cloud & UK Regulatory Delivery
+                      Core Insurance, Clearing, Private Banking &amp; Azure Cloud Delivery
                     </h3>
                   </div>
                   <span className="text-xs font-semibold text-slate-600">

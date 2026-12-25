@@ -11,7 +11,7 @@ export type PortfolioCategoryTag =
   | 'Financial Market Infrastructure & Clearing Operations'
   | 'Insurance & Healthcare Financial Services'
   | 'Actuarial Systems & Cloud Infrastructure'
-  | 'UK Retail, Wholesale & Regulatory Compliance'
+  | 'Private Banking & GSI Infrastructure Governance'
   | 'Global Cloud Readiness & Infrastructure Assessment'
   | 'Microsoft Hybrid Cloud & Enterprise Voice (18 Mandates)';
 
@@ -115,13 +115,13 @@ export const FILTER_TABS: {
     id: 'enterprise-delivery',
     label: 'Enterprise Transformation & Regulatory',
     shortLabel: 'Part B: Enterprise & Reg (6)',
-    description: 'High-stakes IT programme delivery across capital markets, insurance, cloud, and UK statutory licensing.',
+    description: 'High-stakes IT programme delivery across capital markets, private banking, insurance, and enterprise cloud.',
   },
   {
     id: 'regtech-security',
     label: 'RegTech, Audit & Compliance',
     shortLabel: 'RegTech & Compliance',
-    description: 'Autonomous security auditing, dual-market governance analytics, and statutory licensing.',
+    description: 'Autonomous security auditing, dual-market governance analytics, and regulated financial services risk controls.',
   },
   {
     id: 'agile-advisory',
@@ -966,74 +966,98 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     highlightMetric: 'HQ-Led Full Production Azure Migration Across All 18 APAC Offices',
   },
   {
-    id: 'uk-commercial-licensing',
-    title: 'UK Commercial Licensing & AWRS Regulatory Compliance',
-    subtitle: 'Premises Licensing, HMRC AWRS & Statutory Due Diligence (Confidential UK Operator)',
+    id: 'swiss-private-bank-governance',
+    title: 'Swiss Private Bank: Regulated Infrastructure Migration & GSI Governance',
+    subtitle: 'Private-Banking Confidentiality, Change-Control Compliance & Controlled Cutover (Hong Kong)',
     track: 'enterprise-delivery',
-    trackLabel: 'Part B: Regulatory Delivery',
-    role: 'Compliance & Delivery Lead',
-    category: 'UK Retail, Wholesale & Regulatory Compliance',
-    filterGroups: ['all', 'enterprise-delivery', 'regtech-security'],
+    trackLabel: 'Part B: Enterprise Delivery',
+    role: 'Deputy Project Manager (Microsoft Gold Partner / GSI)',
+    category: 'Private Banking & GSI Infrastructure Governance',
+    filterGroups: ['all', 'enterprise-delivery', 'regtech-security', 'agile-advisory'],
     techOrSectorLabel: 'Sector & Mandate',
     techStack: [
-      'HMRC AWRS Compliance',
-      'UK Premises Licensing',
-      'Statutory Operating Schedules',
-      'Due Diligence & Audit Trails',
+      'Private Banking Governance',
+      'GSI Subcontracting',
+      'Change-Control Compliance',
+      'Data Confidentiality Controls',
+      'Microsoft Exchange Infrastructure',
     ],
     overview:
-      'Managed UK local authority Premises Licenses and HMRC AWRS statutory applications for a Confidential UK Operator. Delivered operating schedules, due diligence, and audit trails.',
+      'Coordinated a 9-month regulated messaging infrastructure migration for a Swiss private bank in Hong Kong as Deputy Project Manager at a Microsoft Gold Partner working alongside a Global System Integrator (GSI) lead. Enforced private-banking data confidentiality, formal change-control gates, and structured readiness rehearsals for a controlled production cutover.',
     blueprintVariant: 'infra-stack',
     topologyLayers: [
       {
         layer: 'ZONE 01',
-        label: 'Statutory & Regulatory Baseline',
-        nodes: ['Licensing Act 2003', 'HMRC AWRS Criteria', 'Wholesale Supply-Chain Mapping'],
+        label: 'Private-Banking Confidentiality & Baseline',
+        nodes: [
+          'Regulated Wealth Messaging Estate',
+          'Data Confidentiality Boundaries',
+          'GSI & Partner Scope Alignment',
+        ],
         emphasis: 'light',
         focusSummary:
-          'Audits operational models against Licensing Act 2003 obligations, HMRC AWRS statutory criteria, and wholesale supply-chain provenance requirements.',
+          'Establishes strict private-banking data confidentiality boundaries, stakeholder responsibilities, and infrastructure baselines across Microsoft Gold Partner engineers and Global System Integrator leadership.',
       },
       {
         layer: 'ZONE 02',
-        label: 'Control Framework & Operating Schedules',
-        nodes: ['Due Diligence Policies', 'Premises Operating Schedules', 'Audit Evidence Vault'],
+        label: 'Change-Control & Readiness Governance',
+        nodes: [
+          'Formal Change-Control Gates',
+          'Milestone & RAID Tracking',
+          'Cross-Team Cutover Rehearsals',
+        ],
         emphasis: 'light',
         focusSummary:
-          'Builds verifiable due diligence policies, premises operating schedules, standard operating procedures, and an inspection-ready audit evidence vault.',
+          'Drives disciplined milestone tracking, RAID remediation, formal change-board approvals, and pre-cutover verification between GSI programme management and private-banking IT owners.',
       },
       {
         layer: 'ZONE 03',
-        label: 'Regulatory Submission & Statutory Sign-Off',
-        nodes: ['Local Council Filings', 'HMRC Inspection Clearance', 'Unconditional Licences Granted'],
+        label: 'Controlled Cutover & Service Handover',
+        nodes: [
+          'Controlled Cutover Execution',
+          'Audit-Ready Handover Records',
+          'Verified GSI PM Sign-Off',
+        ],
         emphasis: 'dark',
         focusSummary:
-          'Manages formal local council and HMRC authority submissions through inspection clearance to secure unconditional UK Premises Licences and AWRS approval.',
+          'Executes a controlled production cutover and formal operational handover with verified Global System Integrator Project Manager sign-off.',
       },
     ],
     architectureFlow: [
       {
         step: '01',
-        title: 'Statutory Gap Analysis',
-        detail: 'Audited operations against HMRC AWRS and Licensing Act rules.',
+        title: 'Confidentiality & Scope Baseline',
+        detail:
+          'Aligned private-banking data handling rules, engineering dependencies, and GSI workstream plans.',
       },
       {
         step: '02',
-        title: 'Due Diligence Controls',
-        detail: 'Engineered supply-chain checks, operating schedules, and SOPs.',
+        title: 'Change-Control Governance',
+        detail:
+          'Maintained structured schedules, RAID tracking, and formal change-control approvals across stakeholders.',
       },
       {
         step: '03',
-        title: 'Authority Submissions',
-        detail: 'Managed formal filings with local council and HMRC officers.',
+        title: 'Cutover Readiness & Dry Runs',
+        detail:
+          'Verified transition runbooks, fallback procedures, and technical readiness prior to production windows.',
       },
       {
         step: '04',
-        title: 'Full Licence Sign-Off',
-        detail: 'Secured unconditional UK Premises Licence and AWRS approval.',
+        title: 'Controlled Cutover & Handover',
+        detail:
+          'Completed the 9-month regulated migration smoothly with verified GSI Project Manager endorsement.',
       },
     ],
-    organizationOrEvent: 'Greater London, UK, Confidential UK Commercial & Hospitality Operator',
-    highlightMetric: 'Full UK Local Authority & HMRC AWRS Regulatory Approval Secured',
+    testimonials: [
+      {
+        quote:
+          'Very well organized, takes initiative beyond the expected parameters of his job, and runs an efficient project with no unpleasant surprises.',
+        authorRole: 'Project Manager, Global System Integrator',
+      },
+    ],
+    organizationOrEvent: 'Hong Kong | Microsoft Gold Partner & Global System Integrator Delivery',
+    highlightMetric: '9-Month Regulated Private-Banking Migration Delivered with Zero-Surprise Execution',
   },
   {
     id: 'global-media-cloud-assessment',
@@ -1252,16 +1276,16 @@ export const DIAGNOSTIC_SCENARIOS: DiagnosticScenario[] = [
   {
     id: 'regulatory-compliance',
     scenarioNumber: 'Scenario 04',
-    shortTitle: 'Audit & UK Regulatory Delivery',
-    title: 'High-Stakes Technology Risk Remediation & UK Statutory Licensing',
-    badge: 'Regulatory & Compliance Delivery',
+    shortTitle: 'Audit, Risk & Regulated Delivery',
+    title: 'High-Stakes Technology Risk Remediation & Private-Banking Governance',
+    badge: 'Regulated Financial Services & GSI Governance',
     days30:
-      'Comprehensive gap analysis across statutory requirements (HMRC AWRS, local authority licensing, or financial market IT risk controls).',
+      'Comprehensive baseline audit across financial market IT risk controls, private-banking confidentiality boundaries, and cross-vendor change-control gates.',
     days60:
-      'Prepare operating schedules, due diligence frameworks, multi-jurisdiction compliance mappings, and technical remediation waves.',
+      'Establish formal change-board approvals, multi-jurisdiction compliance mappings, cutover dry runs, and structured technical remediation waves.',
     days90:
-      'Formal audit trail verification, regulatory authority submission, and 100% on-schedule compliance sign-off.',
+      'Audit-ready handover verification, controlled production cutover, and 100% on-schedule compliance sign-off.',
     proof:
-      'Compliance Proof: Secured full UK Premises License & HMRC AWRS approval for a Confidential UK Commercial & Hospitality Operator, cleared Tier-1 UK Exchange risk gates, and built Dual-Market Compliance Analytics.',
+      'Compliance Proof: Cleared Tier-1 UK Exchange EOL risk gates on schedule, coordinated a 9-month Swiss private bank migration alongside a Global System Integrator with controlled cutover governance, and built Dual-Market Compliance Analytics.',
   },
 ];

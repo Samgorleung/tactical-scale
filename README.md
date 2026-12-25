@@ -51,7 +51,7 @@ Build output is generated into the `dist/` directory.
 
 ## Commercial Practices & Pillars
 
-1. **Enterprise Programme & Agile Delivery:** SteerCo governance, RAID management, core banking/insurance modernizations, and UK statutory licensing (HMRC AWRS).
+1. **Enterprise Programme & Agile Delivery:** SteerCo governance, RAID management, core banking and insurance modernizations, private-banking GSI governance, and regulated cloud delivery.
 2. **Applied AI & Agentic Systems Architecture:** Schema-enforced multi-agent systems, Google Gemini, ADK 2.0, Gemma 4, Cloud Run, and Cloudflare Workers.
 3. **AI Coaching, Technical Advisory & Troubleshooting:** Google AI Studio-to-production synchronization, prompt/context engineering governance, and M365 Copilot enablement.
 

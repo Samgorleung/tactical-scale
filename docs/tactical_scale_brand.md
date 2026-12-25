@@ -17,10 +17,10 @@ Tactical Scale bridges the gap between executive strategy and production enginee
 ## 3. Core Service Pillars
 
 ### Pillar 1: Enterprise Programme & Agile Delivery
-Executive delivery leadership across regulated cloud, security, and UK statutory programmes:
+Executive delivery leadership across regulated financial services, private banking, and cloud programmes:
 * **Governance & Turnaround:** SteerCo reporting, RAID remediation, and stage-gate service transition.
 * **Enterprise Cloud Migrations:** Multi-region Azure assessments (1,000+ servers), actuarial migrations, and legacy claims modernization.
-* **UK Regulatory & Cyber Controls:** HMRC AWRS compliance, UK premises licensing, and 300+ EOL server hardening.
+* **Regulated Financial Services & Cyber Controls:** 300+ EOL server hardening, private-banking change-control governance, and GSI delivery oversight.
 
 ### Pillar 2: Applied AI & Agentic Systems Architecture
 Production-grade multi-agent applications engineered with deterministic reliability:
@@ -36,7 +36,7 @@ Hands-on engineering advisory to stabilize AI prototypes and upskill internal te
 
 ## 4. Target Client Segments
 * **Financial Services & Enterprise Operations:** Banks, insurers, and market infrastructure providers seeking PMP and Agile delivery leadership.
-* **SMEs & Commercial Operators:** UK operators requiring workflow modernization, compliance automation, and statutory licensing (HMRC AWRS).
+* **SMEs & Commercial Operators:** UK businesses requiring workflow modernization, compliance automation, and practical AI adoption.
 * **Founders & Product Teams:** Technical and non-technical teams needing schema-enforced AI MVPs and Cloud Run production stability.
 * **Cloud Solution Partners & UK Procurement Teams:** UK Contracting & Cloud Partner Subcontracting across UK Contract Programme Leadership, Fixed-Scope B2B Statements of Work (SOW), and White-Label Associate Subcontracting for Microsoft, Google Cloud, and AWS Partners.
 
